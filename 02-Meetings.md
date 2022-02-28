@@ -9,3 +9,4 @@
 * Pull protocol will be created.
 * Scrum methodology will be used and backlog will be created.
 * For this week, we will talk on Tuesday again.
+* This week we will update our git repository.

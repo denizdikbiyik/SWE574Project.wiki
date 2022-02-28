@@ -8,5 +8,6 @@
 * Features will be tested with unit tests.
 * Pull protocol will be created.
 * Scrum methodology will be used and backlog will be created.
+* We talked about what can go wrong.
 * For this week, we will talk on Tuesday again.
 * This week we will update our git repository.

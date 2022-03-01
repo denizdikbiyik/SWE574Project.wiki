@@ -17,3 +17,4 @@
 * Friday meeting time is decided to be 19-20 and timebox is strictly limited to 1 hour.
 * Deniz showed her SWE573 Project in detail.
 * Fixes will be made to base project independent of new requirements.
+* Bootstrap will be utilized in frontend unless a feature requires any other technology.

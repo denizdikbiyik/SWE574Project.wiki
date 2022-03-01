@@ -11,3 +11,8 @@
 * We talked about what can go wrong.
 * For this week, we will talk on Tuesday again.
 * This week we will update our git repository.
+
+# 2 -01.03.22
+* There may be refactoring to improve testing and maintainability: Decision will be made according to requirements.
+* Friday meeting time is decided to be 19-20 and timebox is strictly limited to 1 hour.
+* Deniz showed her SWE573 Project in detail.

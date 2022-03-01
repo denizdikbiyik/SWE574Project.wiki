@@ -16,3 +16,4 @@
 * There may be refactoring to improve testing and maintainability: Decision will be made according to requirements.
 * Friday meeting time is decided to be 19-20 and timebox is strictly limited to 1 hour.
 * Deniz showed her SWE573 Project in detail.
+* Fixes will be made to base project independent of new requirements.

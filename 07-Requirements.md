@@ -46,6 +46,6 @@
 1st > after 4 weeks
 
 TODO:
-requirement
-usecase diagram
-milestone çatı (ilki 4 haftaya çatı koy ve dallandır)
+* requirement
+* usecase diagram
+* milestone çatı (ilki 4 haftaya çatı koy ve dallandır)

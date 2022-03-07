@@ -1,4 +1,4 @@
-* The team will be communication through WhatsApp and slack channel.
+* The team will be communicating through WhatsApp and slack channel.
 * There will be at least two meetings during each week. One will be on Monday during course hour and the second will be on Friday from 7 pm to 8 pm.
 * Code review will be done in the group before code committing.
 * Pair programming will be done.

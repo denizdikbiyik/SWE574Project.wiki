@@ -37,7 +37,9 @@
 - show featured (showcase) services
 - show nonusers too
 
-# *** API
+# MORE
+
+*** API
 
 3 milestone (2 for development)
 - more milestones but 3 of them with customer

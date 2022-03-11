@@ -186,6 +186,8 @@ Admin Users shall be able to reach the admin dashboard.
 Main page should show featured services.
 Main page should list all services.
 Main page should list all events.
+Users will be able to go to details of the listed services.
+Users will be able to go to details of the listed events.
 Visitors will not be able to go to details of the listed services.
 Visitors will not be able to go to details of the listed events.
 

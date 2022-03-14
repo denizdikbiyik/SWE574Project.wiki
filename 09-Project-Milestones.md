@@ -39,6 +39,4 @@ Notes:
 * reqs düzenle
 * use case diagram düzenle + deadline kısmındaki wording ve tekrar
 * no rich gets richer, no rich gets poorer
-
-* open milestones
 * one issue will be closed

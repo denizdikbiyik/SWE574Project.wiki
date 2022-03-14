@@ -20,14 +20,33 @@
 * Bootstrap will be utilized in frontend unless a feature requires any other technology.
 
 # 3 - 04.03.22
+* Wiki pages are arranged.
+* General project management on Github is discussed.
 
 # 4 - 07.03.22
+* First requirement elicitation is started.
+* Requirement general notes are discussed.
+* Requirement notes are classified.
+* Requirement classifications are shared to write the requirements.
 
 # 5 - 11.03.22
+* Requirements are finalized by combining all member's requirements.
+* General language for all requirements is applied.
+* Use case diagram is discussed.
 
 # 6 - 13.03.22
-* The project requirements are analyzed and milestones are 
+* The project requirements are analyzed in an Excel file.
+* The requirements are prioritized with team member voting.
+* Deployment times are decided.
+* Milestones are decided according to prioritizations.
 
 # 7 - 14.03.22
+* Wiki pages are finalized for merge and version control protocols.
+* Milestones are opened.
+* Requirements finalization is done.
+* Use case diagram is discussed.
 
 # 8 - 15.03.22
+* Sub tasks for requirements are decided.
+* Issues are decided for the sub tasks.
+* Tasks are assigned to responsible members. 

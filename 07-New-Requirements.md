@@ -36,16 +36,16 @@
 1. Users shall be able to search services according to tags.
 1. Users shall be able to search services by location on their profile.
 1. Users shall be able to search services according to the location they choose.
-1. Users shall be able to search services by determining the distance according to the location on their location.
+1. Users shall be able to search services by determining the distance according to the location on their profile.
 1. Users shall be able to search services by determining the distance according to the location they choose.
-1. Users shall be able to search services by delivery time of the service.
+1. Users shall be able to search services by delivery time.
 1. Users shall be able to search services by any word on the name and description.
 1. Users shall be able to search events according to tags.
 1. Users shall be able to search events by location on their profile.
 1. Users shall be able to search events according to the location they choose.
-1. Users shall be able to search events by determining the distance according to the location on their location.
+1. Users shall be able to search events by determining the distance according to the location on their profile.
 1. Users shall be able to search events by determining the distance according to the location they choose.
-1. Users shall be able to search events by delivery time of the service.
+1. Users shall be able to search events by delivery time.
 1. Users shall be able to search events by any word on the name and description.
 
 ## History
@@ -73,8 +73,6 @@
 
 ## Communication (gizlilik konusu sorulacak)
 1. Service providers and takers shall be able to communicate with each other under the service.
-1. Event providers and takers shall be able to communicate with each other under the service.
-1. Service providers and takers shall be able to communicate with each other under the event.
 1. Event providers and takers shall be able to communicate with each other under the event.
 
 ## Notification

@@ -59,13 +59,19 @@
 1. Users shall be able to see history of requests wanted from them.
 
 ## Deadline
-1. The offer creator shall be able to determine a deadline for requests to be sent to that offer.
-1. The system shall delete the service offer if there’s no request for that offer until the deadline.
-1. The offer creator shall be able to edit the offer only two times at most.
-1. The offer creator shall be able to edit the offer only before 24 hours left to the delivery time.
-1. The offer creator shall be able to delete the offer only before 24 hours left to the delivery time.
-1. The offer creator shall be able to accept any request until 24 hours left to delivery time.
-1. The system shall remove any service offer from display when the delivery date expires.
+1. Users shall be able to determine a deadline for applications to be sent to the service they create.
+1. Users shall be able to edit their services only two times at most.
+1. Users shall be able to edit their services until 24 hours left to delivery time.
+1. Users shall be able to delete their services until 24 hours left to delivery time.
+1. Users shall be able to accept any application for own service until 24 hours left to delivery time.
+1. Users shall be able to delete any application for own service until 24 hours left to delivery time.
+1. Users shall not be able to see delivery date expired service on the main display.
+1. Users shall be able to determine a deadline for applications to be sent to the event they create.
+1. Users shall be able to edit their events only two times at most.
+1. Users shall be able to edit their events until 24 hours left to delivery time.
+1. Users shall be able to delete their events until 24 hours left to delivery time.
+1. Users shall be able to delete any application for own event until 24 hours left to delivery time.
+1. Users shall not be able to see delivery date expired event on the main display.
 
 ## Communication (gizlilik konusu sorulacak)
 1. Service providers and takers shall be able to communicate with each other under the service.

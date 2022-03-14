@@ -48,4 +48,4 @@ Notes:
 * reqs düzenle
 * use case diagram düzenle
 
-* rich gets richer
+* no rich gets richer, no rich gets poorer

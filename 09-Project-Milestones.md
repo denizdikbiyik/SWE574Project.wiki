@@ -31,7 +31,6 @@
 
 
 Notes:
-** deletei zorlaştır ve önerme
 * like button
 * class and sequence diagram
 * reqs düzenle

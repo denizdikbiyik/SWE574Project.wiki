@@ -12,9 +12,17 @@
 * For this week, we will talk on Tuesday again.
 * This week we will update our git repository.
 
-# 2 -01.03.22
+# 2 - 01.03.22
 * There may be refactoring to improve testing and maintainability: Decision will be made according to requirements.
 * Friday meeting time is decided to be 19-20 and timebox is strictly limited to 1 hour.
 * Deniz showed her SWE573 Project in detail.
 * Fixes will be made to base project independent of new requirements.
 * Bootstrap will be utilized in frontend unless a feature requires any other technology.
+
+# 3 - 04.03.22
+
+# 4 - 07.03.22
+
+# 5 - 11.03.22
+
+# 6 - 14.03.22

@@ -1,6 +1,6 @@
-0. Admin Dashboard
-0.0. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
-0.0. The user with admin role shall be able to filter and monitor the services created by the members. 
+## Admin Dashboard
+0. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
+0. The user with admin role shall be able to filter and monitor the services created by the members. 
 The user with admin role shall be able to see the details of the services in a chosen period.
 The details of the services shall include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.
 The user with admin role shall be able to see the number of the services created by the members in a chosen period.

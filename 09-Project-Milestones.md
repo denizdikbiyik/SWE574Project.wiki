@@ -17,7 +17,7 @@
   - Deliverables:
     - The Deployed Product with the new features below:
       - The Service Recommendation Functionality
-      - The Deadline Creation Functionality for Services and Events
+      - The Deadline Functionality
       - The Followed User Activity Feed
 * Milestone 4
   - Deadline: 04.06.2022

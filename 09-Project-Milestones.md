@@ -35,7 +35,6 @@ Notes:
 * communication between accepted and owner
 * like button
 * class and sequence diagram
-* meetings wiki düzenle
 * reqs düzenle
 * use case diagram düzenle + deadline kısmındaki wording ve tekrar
 * no rich gets richer, no rich gets poorer

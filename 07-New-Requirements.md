@@ -97,18 +97,18 @@
 1. User with admin role shall be able to get notification when a complaint is made.
 
 ## Followed Page (w3c activity stream)
-1. Users shall see a feed that shows the activities of the users they follow.
-1. The feed shall show the services created by the users that are followed.
-1. The feed shall show the services applied by the users that are followed.
-1. The feed shall show the services taken by the users that are followed.
-1. The feed shall show the services updated by the users that are followed.
-1. The feed shall show the comments written to any service by the users that are followed.
-1. The feed shall show the events created by the users that are followed.
-1. The feed shall show the events applied by the users that are followed.
-1. The feed shall show the events taken by the users that are followed.
-1. The feed shall show the events updated by the users that are followed.
-1. The feed shall show the comments written to any event by the users that are followed.
-1. The feed shall show the items in the order of activity creation time from newest to the oldest.
+1. Users shall be able to see a feed that shows the activities of the users they follow.
+1. Users shall be able to see the services created by the users they are followed.
+1. Users shall be able to see the services applied by the users they are followed.
+1. Users shall be able to see the services taken by the users they are followed.
+1. Users shall be able to see the services updated by the users they are followed.
+1. Users shall be able to see the comments of the services by the users they are followed.
+1. Users shall be able to see the events created by the users they are followed.
+1. Users shall be able to see the events applied by the users they are followed.
+1. Users shall be able to see the events taken by the users they are followed.
+1. Users shall be able to see the events updated by the users they are followed.
+1. Users shall be able to see the comments of the events by the users they are followed.
+1. Users shall be able to see the feed in the order of activity creation time from newest to the oldest.
 
 ## Roles
 1. Users shall have a role called Admin User.

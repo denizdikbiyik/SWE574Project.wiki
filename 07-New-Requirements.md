@@ -2,10 +2,10 @@
 1. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
 1. The user with admin role shall be able to filter and monitor the services created by the members. 
 1. The user with admin role shall be able to see the details of the services in a chosen period.
-1. The details of the services shall include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.
+1. The user with admin role shall be able to see the details of the services which include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.
 1. The user with admin role shall be able to see the number of the services created by the members in a chosen period.
 1. The user with admin role shall be able to see the status of the services created by the members in a chosen period.
-1. The status of the service shall include “received application”, “no application”, “application accepted”, “no accepted application”, “cancelled before delivery”, “accepted request cancelled”, “offer with no requests cancelled”, “offer with requests cancelled”, “offers with accepted requests cancelled”, “services delivered”, “service with accepted request not delivered”, “delivery deadline passed without delivery” labels.
+1. The user with admin role shall be able to see the status of the service which include “received application”, “no application”, “application accepted”, “no accepted application”, “cancelled before delivery”, “accepted request cancelled”, “offer with no requests cancelled”, “offer with requests cancelled”, “offers with accepted requests cancelled”, “services delivered”, “service with accepted request not delivered”, “delivery deadline passed without delivery” labels.
 1. The user with admin role shall be able to filter and monitor the requests created for the services available in the system and the details of these requests in a chosen period.
 1. The user with admin role shall be able to see the number of requests created by the members in a chosen period.
 1. The user with admin role shall be able to filter and monitor the services delivered and the details of these services in a chosen period.
@@ -29,10 +29,10 @@
 
 ## Recommendation
 1. Users shall be able to get recommendations according to their applied services.
-1. Users shall be able to get recommendations according to their followed friends' activities.
+1. Users shall be able to get recommendations according to their followed friends' activities if they are new comers.
 1. Users shall be able to get recommendations according to their recommendation rating.
 1. Users shall be able to get recommendations according to their profile information if they are new comers.
-1. Usera shall be able to rate their recommendations.
+1. Users shall be able to rate their recommendations.
 
 ## Effective Search
 1. Users shall be able to search services according to tags.
@@ -114,7 +114,7 @@
 1. The user with admin role shall be able to reach the admin dashboard.
 
 ## Main Page
-1. Users shall be able to see featured services on main page.
+1. Users shall be able to see featured services on the main page.
 1. Users shall be able to see the list of all services on the main page.
 1. Users shall be able to see the list of all events on the main page.
 1. Users shall be able to go to details of the listed services.

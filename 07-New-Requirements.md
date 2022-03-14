@@ -1,31 +1,29 @@
 ## Admin Dashboard
 1. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
-1. The user with admin role shall be able to filter and monitor the services created by the members. 
-1. The user with admin role shall be able to see the details of the services in a chosen period.
+1. The user with admin role shall be able to filter and monitor the services created by the members in a chosen period.
 1. The user with admin role shall be able to see the details of the services which include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.
 1. The user with admin role shall be able to see the number of the services created by the members in a chosen period.
 1. The user with admin role shall be able to see the status of the services created by the members in a chosen period.
-1. The user with admin role shall be able to see the status of the service which include “received application”, “no application”, “application accepted”, “no accepted application”, “cancelled before delivery”, “accepted request cancelled”, “offer with no requests cancelled”, “offer with requests cancelled”, “offers with accepted requests cancelled”, “services delivered”, “service with accepted request not delivered”, “delivery deadline passed without delivery” labels.
-1. The user with admin role shall be able to filter and monitor the requests created for the services available in the system and the details of these requests in a chosen period.
-1. The user with admin role shall be able to see the number of requests created by the members in a chosen period.
-1. The user with admin role shall be able to filter and monitor the services delivered and the details of these services in a chosen period.
+1. The user with admin role shall be able to filter and monitor the applications created for the services available in the system in a chosen period.
+1. The user with admin role shall be able to see the number of applications created by the members in a chosen period.
+1. The user with admin role shall be able to filter and monitor the services delivered in a chosen period.
 1. The user with admin role shall be able to see the number of services delivered in a chosen period.
-1. The user with admin role shall be able to filter and monitor the service offers cancelled and the details of these offers in a chosen period.
-1. The user with admin role shall be able to see the number of service offers cancelled in a chosen period.
-1. The user with admin role shall be able to filter and monitor the events created by the members and the details of these events in a chosen period.
-1. The user with admin role shall be able to filter and monitor the members accepting the events in a chosen period.
-1. The user with admin role shall be able to filter and monitor the highest rated users and services delivered in a chosen period via the control panel.
-1. The user with admin role shall be able to monitor the user profiles and their activity history via the control panel.
-1. The user with admin role shall be able to monitor the new registrations and their number for a chosen period via the control panel.
-1. The user with admin role shall be able to monitor the online members and their number via the control panel.
-1. The user with admin role shall be to choose a service to showcase as a “featured service” from the available services offered via the control panel.
-1. The user with admin role shall be able to display the “featured service” to visitors (?) and members in the main page.
-1. The system will display the featured service for a duration of one week.
+1. The user with admin role shall be able to filter and monitor the services cancelled in a chosen period.
+1. The user with admin role shall be able to see the number of services cancelled in a chosen period.
+1. The user with admin role shall be able to filter and monitor the events created by the members in a chosen period.
+1. The user with admin role shall be able to filter and monitor the members applied the events in a chosen period.
+1. The user with admin role shall be able to filter and monitor the highest rated users and services delivered in a chosen period via an admin dashboard.
+1. The user with admin role shall be able to monitor the user profiles and their activity history via an admin dashboard.
+1. The user with admin role shall be able to monitor the new registrations and their number for a chosen period via an admin dashboard.
+1. The user with admin role shall be able to monitor the online members and their number via an admin dashboard.
 1. The user with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
-1. The user with admin role shall be able to inactivate any member.
-1. The user with admin role shall be able to inactivate/cancel any service offer.
-1. The user with admin role shall be able to inactivate/cancel any request for an offer.
-1. The user with admin role shall be able to inactivate any event.
+1. The user with admin role shall be able to flag any user as inactive.
+1. The user with admin role shall be able to flag any service as inactive.
+1. The user with admin role shall be able to flag any application as inactive.
+1. The user with admin role shall be able to flag any event as inactive.
+1. The user with admin role shall be to choose a service to showcase as a “featured service” from the available services via an admin dashboard.
+1. The user with admin role shall be able to display the “featured service” to all users on the main page.
+1. The users shall be able to see featured services for a duration of one week.
 
 ## Recommendation
 1. Users shall be able to get recommendations according to their applied services.

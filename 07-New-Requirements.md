@@ -72,8 +72,8 @@
 1. Users shall not be able to see delivery date expired event on the main display.
 
 ## Communication (gizlilik konusu sorulacak)
-1. Service providers and takers shall be able to communicate with each other under the service.
-1. Event providers and takers shall be able to communicate with each other under the event.
+1. Service providers and accepted service takers shall be able to communicate with each other under the service.
+1. Event providers and accepted event takers shall be able to communicate with each other under the event.
 
 ## Notification
 1. Users shall be able to get notification when an application is done to their service.

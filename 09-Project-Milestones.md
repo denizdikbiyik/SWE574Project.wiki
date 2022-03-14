@@ -32,7 +32,6 @@
 
 Notes:
 ** deletei zorlaştır ve önerme
-* communication between accepted and owner
 * like button
 * class and sequence diagram
 * reqs düzenle

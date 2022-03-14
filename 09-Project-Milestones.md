@@ -23,7 +23,7 @@
   - Deadline: 04.06.2022
   - Deliverables:
     - The Deployed Product with the new features below:
-      - History
+      - Report the History of User Activities
       - Notifications
     - The Project Report
 

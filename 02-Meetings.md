@@ -25,4 +25,9 @@
 
 # 5 - 11.03.22
 
-# 6 - 14.03.22
+# 6 - 13.03.22
+* The project requirements are analyzed and milestones are 
+
+# 7 - 14.03.22
+
+# 8 - 15.03.22

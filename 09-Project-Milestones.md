@@ -31,20 +31,15 @@
 
 
 Notes:
-* Ask api
-
-* ask "gizlilik" ve servisi almayanlar (applied, accepted) + kabul almayan nasıl sorar
-** zorlaştır ve önerme > iptali
+** deletei zorlaştır ve önerme
 * communication between accepted and owner
 * like button
-* rename diagram wiki
+* class and sequence diagram
+* meetings wiki düzenle
+* reqs düzenle
+* use case diagram düzenle + deadline kısmındaki wording ve tekrar
+* no rich gets richer, no rich gets poorer
 
 * open milestones
 * one issue will be closed
-* class and sequence diagram
-
-* meetings wiki düzenle
-* reqs düzenle
-* use case diagram düzenle
-
-* no rich gets richer, no rich gets poorer
+* rename diagram wiki

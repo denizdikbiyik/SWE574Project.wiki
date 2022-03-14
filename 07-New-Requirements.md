@@ -67,7 +67,7 @@
 1. The offer creator shall be able to accept any request until 24 hours left to delivery time.
 1. The system shall remove any service offer from display when the delivery date expires.
 
-## Communication (Emre) (gizlilik konusu sorulacak)
+## Communication (gizlilik konusu sorulacak)
 1. Service providers and takers shall be able to communicate with each other under the service.
 1. Event providers and takers shall be able to communicate with each other under the service.
 1. Service providers and takers shall be able to communicate with each other under the event.
@@ -114,10 +114,13 @@
 1. The user with admin role shall be able to reach the admin dashboard.
 
 ## Main Page
-1. Main page shall show featured services.
-1. Main page shall list all services.
-1. Main page shall list all events.
+1. Users shall be able to see featured services on main page.
+1. Users shall be able to see the list of all services on the main page.
+1. Users shall be able to see the list of all events on the main page.
 1. Users shall be able to go to details of the listed services.
 1. Users shall be able to go to details of the listed events.
+1. Visitors shall be able to see featured services on main page.
+1. Visitors shall be able to see the list of all services on the main page.
+1. Visitors shall be able to see the list of all events on the main page.
 1. Visitors shall not be able to go to details of the listed services.
 1. Visitors shall not be able to go to details of the listed events.

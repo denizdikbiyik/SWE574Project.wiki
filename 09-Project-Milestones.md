@@ -17,7 +17,7 @@
   - Deliverables:
     - The Deployed Product with the new features below:
       - The Service Recommendation Functionality
-      - The Deadline Functionality
+      - The Deadline Functionality for Services
       - The Followed User Activity Feed
 * Milestone 4
   - Deadline: 04.06.2022
@@ -28,3 +28,25 @@
     - The Project Report
 
 
+
+
+Notes:
+* Ask api
+* Ask deadline for events
+* is deadline 04.06.22
+* ask "gizlilik" ve servisi almayanlar (applied, accepted) + kabul almayan nasıl sorar
+* milestones
+
+
+
+
+
+
+
+
+
+
+
+* open milestones
+* one issue will be closed
+* class and sequence diagram

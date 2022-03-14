@@ -42,4 +42,3 @@ Notes:
 
 * open milestones
 * one issue will be closed
-* rename diagram wiki

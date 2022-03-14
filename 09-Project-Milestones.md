@@ -43,6 +43,13 @@ Notes:
 
 
 
+** zorlaştır ve önerme > iptali
+* communication between accepted and owner
+* like button
+
+
+
+
 
 
 

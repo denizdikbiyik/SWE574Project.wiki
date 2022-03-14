@@ -34,153 +34,90 @@
 1. Users will be able to get recommendations according to their profile information if they are new comers.
 1. Usera shall be able to rate their recommendations.
 
+## Effective Search
+1. Users will be able to search services according to tags.
+1. Users will be able to search services by location on their profile.
+1. Users will be able to search services according to the location they choose.
+1. Users will be able to search services by determining the distance according to the location on their location.
+1. Users will be able to search services by determining the distance according to the location they choose.
+1. Users will be able to search services by delivery time of the service.
+1. Users will be able to search services by any word on the name and description.
+1. Users will be able to search events according to tags.
+1. Users will be able to search events by location on their profile.
+1. Users will be able to search events according to the location they choose.
+1. Users will be able to search events by determining the distance according to the location on their location.
+1. Users will be able to search events by determining the distance according to the location they choose.
+1. Users will be able to search events by delivery time of the service.
+1. Users will be able to search events by any word on the name and description.
 
+## History
+1. Users will be able to see history of their created services.
+1. Users will be able to see history of their applied services.
+1. Users will be able to see history of their created events.
+1. Users will be able to see history of their applied events.
+1. Users will be able to see history of their created requests.
+1. Users will be able to see history of requests wanted from them.
 
-## Effective Search (Sultan)
-- search interested
-- search by locationa göre distance (yer seçip ona göre)
-- search by delivery time
-- by text
-- add these search to the event too
-
-Users will be able to search services according to tags.
-Users will be able to search services by location on their profile.
-Users will be able to search services according to the location they choose.
-Users will be able to search services by determining the distance according to the location on their location.
-Users will be able to search services by determining the distance according to the location they choose.
-Users will be able to search services by delivery time of the service.
-Users will be able to search services by any word on the name and description.
-Users will be able to search events according to tags.
-Users will be able to search events by location on their profile.
-Users will be able to search events according to the location they choose.
-Users will be able to search events by determining the distance according to the location on their location.
-Users will be able to search events by determining the distance according to the location they choose.
-Users will be able to search events by delivery time of the service.
-Users will be able to search events by any word on the name and description.
-
-
-
-
-## History (Sultan)
-- what I offered
-- what I took
-
-Users will be able to see history of their created services.
-Users will be able to see history of their applied services.
-Users will be able to see history of their created events.
-Users will be able to see history of their applied events.
-Users will be able to see history of their created requests.
-Users will be able to see history of requests wanted from them.
-
-
-
-## Deadline (Alper)
-- application (decide that) - (will be selected while creating by owner)
-- edit (+ delete ?) (24 hour)
-
-The offer creator shall be able to determine a deadline for requests to be sent to that offer.
-The system shall delete the service offer if there’s no request for that offer until the deadline.
-The offer creator shall be able to edit the offer only two times at most.
-The offer creator shall be able to edit the offer only before 24 hours left to the delivery time.
-The offer creator shall be able to delete the offer only before 24 hours left to the delivery time.
-The offer creator shall be able to accept any request until 24 hours left to delivery time.
-The system shall remove any service offer from display when the delivery date expires.
-
-
-
+## Deadline
+1. The offer creator shall be able to determine a deadline for requests to be sent to that offer.
+1. The system shall delete the service offer if there’s no request for that offer until the deadline.
+1. The offer creator shall be able to edit the offer only two times at most.
+1. The offer creator shall be able to edit the offer only before 24 hours left to the delivery time.
+1. The offer creator shall be able to delete the offer only before 24 hours left to the delivery time.
+1. The offer creator shall be able to accept any request until 24 hours left to delivery time.
+1. The system shall remove any service offer from display when the delivery date expires.
 
 ## Communication (Emre) (gizlilik konusu sorulacak)
-- between service provider and taker as forum
-- between event provider taker as forum
+1. Service providers and takers should be able to communicate with each other under the service.
+1. Event providers and takers should be able to communicate with each other under the service.
+1. Service providers and takers should be able to communicate with each other under the event.
+1. Event providers and takers should be able to communicate with each other under the event.
 
-Service providers and takers should be able to communicate with each other under the service.
-Event providers and takers should be able to communicate with each other under the service.
-Service providers and takers should be able to communicate with each other under the event.
-Event providers and takers should be able to communicate with each other under the event.
+## Notification
+1. Users will be able to get notification when an application is done to their service.
+1. Users will be able to get notification when their service application is accepted.
+1. Users will be able to get notification when a service they applied is edited.
+1. Users will be able to get notification when a service they applied is deleted.
+1. Users will be able to get notification when a request is done from them.
+1. Users will be able to get notification when a service is created with their request.
+1. Users will be able to get notification when an application is done to their event.
+1. Users will be able to get notification when their event application is accepted.
+1. Users will be able to get notification when an event they applied is edited.
+1. Users will be able to get notification when an event they applied is deleted.
+1. Users will see unread messages on the navigation if they have unread notifications.
+1. Users will be able to make notifications read when they open the notification.
+1. Users will not be able to open the notification for deleted object.
+1. Users will be able to make notifications read for deleted objects when they open the notification page.
+1. Users will be able to get notification when a comment is added to their own service.
+1. Users will be able to get notification when a comment is added to the service they applied.
+1. Users will be able to get notification when a comment is added to their own event.
+1. Users will be able to get notification when a comment is added to the event they applied.
+1. User with admin role will be able to get notification when a complaint is made.
 
+## Followed Page (w3c activity stream)
+1. Users shall see a feed that shows the activities of the users they follow.
+1. The feed shall show the services created by the users that are followed.
+1. The feed shall show the services applied by the users that are followed.
+1. The feed shall show the services taken by the users that are followed.
+1. The feed shall show the services updated by the users that are followed.
+1. The feed shall show the comments written to any service by the users that are followed.
+1. The feed shall show the events created by the users that are followed.
+1. The feed shall show the events applied by the users that are followed.
+1. The feed shall show the events taken by the users that are followed.
+1. The feed shall show the events updated by the users that are followed.
+1. The feed shall show the comments written to any event by the users that are followed.
+1. The feed shall show the items in the order of activity creation time from newest to the oldest.
 
+## Roles
+1. Users may have a role called Admin User.
+1. Admin Users shall be able to operate like regular users.
+1. Admin Users shall be able to reach the admin dashboard.
 
-
-## Notification (bende var ama tam neler olacak onlara göre geliştirelim) (Deniz)
-
-Users will be able to get notification when an application is done to their service.
-Users will be able to get notification when their service application is accepted.
-Users will be able to get notification when a service they applied is edited.
-Users will be able to get notification when a service they applied is deleted.
-Users will be able to get notification when a request is done from them.
-Users will be able to get notification when a service is created with their request.
-Users will be able to get notification when an application is done to their event.
-Users will be able to get notification when their event application is accepted.
-Users will be able to get notification when an event they applied is edited.
-Users will be able to get notification when an event they applied is deleted.
-Users will see unread messages on the navigation if they have unread notifications.
-Users will be able to make notifications read when they open the notification.
-Users will not be able to open the notification for deleted object.
-Users will be able to make notifications read for deleted objects when they open the notification page.
-Users will be able to get notification when a comment is added to their own service.
-Users will be able to get notification when a comment is added to the service they applied.
-Users will be able to get notification when a comment is added to their own event.
-Users will be able to get notification when a comment is added to the event they applied.
-User with admin role will be able to get notification when a complaint is made.
-
-
-
-
-## Followed Page (w3c activity stream) (Muhammed)
-- followed users' recent activities (create, edit, delete, apply, confirm ??)
-
-Users shall see a feed that shows the activities of the users they follow.
-The feed shall show the services created by the users that are followed.
-The feed shall show the services applied by the users that are followed.
-The feed shall show the services taken by the users that are followed.
-The feed shall show the services updated by the users that are followed.
-The feed shall show the comments written to any service by the users that are followed.
-The feed shall show the events created by the users that are followed.
-The feed shall show the events applied by the users that are followed.
-The feed shall show the events taken by the users that are followed.
-The feed shall show the events updated by the users that are followed.
-The feed shall show the comments written to any event by the users that are followed.
-The feed shall show the items in the order of activity creation time from newest to the oldest.
-
-
-
-
-
-## Roles (Muhammed)
-- admin and user types
-
-Users may have a role called Admin User.
-Admin Users shall be able to operate like regular users.
-Admin Users shall be able to reach the admin dashboard.
-
-
-
-
-
-## Main Page (Emre)
-- at first, most important
-- show featured (showcase) services
-- show nonusers too
-
-Main page should show featured services.
-Main page should list all services.
-Main page should list all events.
-Users will be able to go to details of the listed services.
-Users will be able to go to details of the listed events.
-Visitors will not be able to go to details of the listed services.
-Visitors will not be able to go to details of the listed events.
-
-
-
-# MORE
-
-*** API
-
-3 milestone (2 for development)
-- more milestones but 3 of them with customer
-1st > after 4 weeks
-
-TODO:
-* requirement
-* usecase diagram
-* milestone çatı (ilki 4 haftaya çatı koy ve dallandır)
+## Main Page
+1. Main page should show featured services.
+1. Main page should list all services.
+1. Main page should list all events.
+1. Users will be able to go to details of the listed services.
+1. Users will be able to go to details of the listed events.
+1. Visitors will not be able to go to details of the listed services.
+1. Visitors will not be able to go to details of the listed events.

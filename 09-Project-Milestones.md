@@ -43,3 +43,7 @@ Notes:
 * open milestones
 * one issue will be closed
 * class and sequence diagram
+
+* meetings wiki düzenle
+* reqs düzenle
+* use case diagram düzenle

@@ -33,26 +33,12 @@
 Notes:
 * Ask api
 * Ask deadline for events
-* is deadline 04.06.22
+
 * ask "gizlilik" ve servisi almayanlar (applied, accepted) + kabul almayan nasıl sorar
-* milestones
-
-
-
-
-
-
-
 ** zorlaştır ve önerme > iptali
 * communication between accepted and owner
 * like button
-
-
-
-
-
-
-
+* rename diagram wiki
 
 * open milestones
 * one issue will be closed

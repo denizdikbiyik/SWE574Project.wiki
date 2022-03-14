@@ -21,42 +21,42 @@
 1. The user with admin role shall be to choose a service to showcase as a “featured service” from the available services offered via the control panel.
 1. The user with admin role shall be able to display the “featured service” to visitors (?) and members in the main page.
 1. The system will display the featured service for a duration of one week.
-1. The user with admin role should be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
-1. The user with admin role should be able to inactivate any member.
-1. The user with admin role should be able to inactivate/cancel any service offer.
-1. The user with admin role should be able to inactivate/cancel any request for an offer.
-1. The user with admin role should be able to inactivate any event.
+1. The user with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
+1. The user with admin role shall be able to inactivate any member.
+1. The user with admin role shall be able to inactivate/cancel any service offer.
+1. The user with admin role shall be able to inactivate/cancel any request for an offer.
+1. The user with admin role shall be able to inactivate any event.
 
 ## Recommendation
-1. Users will be able to get recommendations according to their applied services.
-1. Users will be able to get recommendations according to their followed friends' activities.
-1. Users will be able to get recommendations according to their recommendation rating.
-1. Users will be able to get recommendations according to their profile information if they are new comers.
+1. Users shall be able to get recommendations according to their applied services.
+1. Users shall be able to get recommendations according to their followed friends' activities.
+1. Users shall be able to get recommendations according to their recommendation rating.
+1. Users shall be able to get recommendations according to their profile information if they are new comers.
 1. Usera shall be able to rate their recommendations.
 
 ## Effective Search
-1. Users will be able to search services according to tags.
-1. Users will be able to search services by location on their profile.
-1. Users will be able to search services according to the location they choose.
-1. Users will be able to search services by determining the distance according to the location on their location.
-1. Users will be able to search services by determining the distance according to the location they choose.
-1. Users will be able to search services by delivery time of the service.
-1. Users will be able to search services by any word on the name and description.
-1. Users will be able to search events according to tags.
-1. Users will be able to search events by location on their profile.
-1. Users will be able to search events according to the location they choose.
-1. Users will be able to search events by determining the distance according to the location on their location.
-1. Users will be able to search events by determining the distance according to the location they choose.
-1. Users will be able to search events by delivery time of the service.
-1. Users will be able to search events by any word on the name and description.
+1. Users shall be able to search services according to tags.
+1. Users shall be able to search services by location on their profile.
+1. Users shall be able to search services according to the location they choose.
+1. Users shall be able to search services by determining the distance according to the location on their location.
+1. Users shall be able to search services by determining the distance according to the location they choose.
+1. Users shall be able to search services by delivery time of the service.
+1. Users shall be able to search services by any word on the name and description.
+1. Users shall be able to search events according to tags.
+1. Users shall be able to search events by location on their profile.
+1. Users shall be able to search events according to the location they choose.
+1. Users shall be able to search events by determining the distance according to the location on their location.
+1. Users shall be able to search events by determining the distance according to the location they choose.
+1. Users shall be able to search events by delivery time of the service.
+1. Users shall be able to search events by any word on the name and description.
 
 ## History
-1. Users will be able to see history of their created services.
-1. Users will be able to see history of their applied services.
-1. Users will be able to see history of their created events.
-1. Users will be able to see history of their applied events.
-1. Users will be able to see history of their created requests.
-1. Users will be able to see history of requests wanted from them.
+1. Users shall be able to see history of their created services.
+1. Users shall be able to see history of their applied services.
+1. Users shall be able to see history of their created events.
+1. Users shall be able to see history of their applied events.
+1. Users shall be able to see history of their created requests.
+1. Users shall be able to see history of requests wanted from them.
 
 ## Deadline
 1. The offer creator shall be able to determine a deadline for requests to be sent to that offer.
@@ -68,31 +68,31 @@
 1. The system shall remove any service offer from display when the delivery date expires.
 
 ## Communication (Emre) (gizlilik konusu sorulacak)
-1. Service providers and takers should be able to communicate with each other under the service.
-1. Event providers and takers should be able to communicate with each other under the service.
-1. Service providers and takers should be able to communicate with each other under the event.
-1. Event providers and takers should be able to communicate with each other under the event.
+1. Service providers and takers shall be able to communicate with each other under the service.
+1. Event providers and takers shall be able to communicate with each other under the service.
+1. Service providers and takers shall be able to communicate with each other under the event.
+1. Event providers and takers shall be able to communicate with each other under the event.
 
 ## Notification
-1. Users will be able to get notification when an application is done to their service.
-1. Users will be able to get notification when their service application is accepted.
-1. Users will be able to get notification when a service they applied is edited.
-1. Users will be able to get notification when a service they applied is deleted.
-1. Users will be able to get notification when a request is done from them.
-1. Users will be able to get notification when a service is created with their request.
-1. Users will be able to get notification when an application is done to their event.
-1. Users will be able to get notification when their event application is accepted.
-1. Users will be able to get notification when an event they applied is edited.
-1. Users will be able to get notification when an event they applied is deleted.
-1. Users will see unread messages on the navigation if they have unread notifications.
-1. Users will be able to make notifications read when they open the notification.
-1. Users will not be able to open the notification for deleted object.
-1. Users will be able to make notifications read for deleted objects when they open the notification page.
-1. Users will be able to get notification when a comment is added to their own service.
-1. Users will be able to get notification when a comment is added to the service they applied.
-1. Users will be able to get notification when a comment is added to their own event.
-1. Users will be able to get notification when a comment is added to the event they applied.
-1. User with admin role will be able to get notification when a complaint is made.
+1. Users shall be able to get notification when an application is done to their service.
+1. Users shall be able to get notification when their service application is accepted.
+1. Users shall be able to get notification when a service they applied is edited.
+1. Users shall be able to get notification when a service they applied is deleted.
+1. Users shall be able to get notification when a request is done from them.
+1. Users shall be able to get notification when a service is created with their request.
+1. Users shall be able to get notification when an application is done to their event.
+1. Users shall be able to get notification when their event application is accepted.
+1. Users shall be able to get notification when an event they applied is edited.
+1. Users shall be able to get notification when an event they applied is deleted.
+1. Users shall see unread messages on the navigation if they have unread notifications.
+1. Users shall be able to make notifications read when they open the notification.
+1. Users shall not be able to open the notification for deleted object.
+1. Users shall be able to make notifications read for deleted objects when they open the notification page.
+1. Users shall be able to get notification when a comment is added to their own service.
+1. Users shall be able to get notification when a comment is added to the service they applied.
+1. Users shall be able to get notification when a comment is added to their own event.
+1. Users shall be able to get notification when a comment is added to the event they applied.
+1. User with admin role shall be able to get notification when a complaint is made.
 
 ## Followed Page (w3c activity stream)
 1. Users shall see a feed that shows the activities of the users they follow.
@@ -109,15 +109,15 @@
 1. The feed shall show the items in the order of activity creation time from newest to the oldest.
 
 ## Roles
-1. Users may have a role called Admin User.
-1. Admin Users shall be able to operate like regular users.
-1. Admin Users shall be able to reach the admin dashboard.
+1. Users shall have a role called Admin User.
+1. The user with admin role shall be able to operate like regular users.
+1. The user with admin role shall be able to reach the admin dashboard.
 
 ## Main Page
-1. Main page should show featured services.
-1. Main page should list all services.
-1. Main page should list all events.
-1. Users will be able to go to details of the listed services.
-1. Users will be able to go to details of the listed events.
-1. Visitors will not be able to go to details of the listed services.
-1. Visitors will not be able to go to details of the listed events.
+1. Main page shall show featured services.
+1. Main page shall list all services.
+1. Main page shall list all events.
+1. Users shall be able to go to details of the listed services.
+1. Users shall be able to go to details of the listed events.
+1. Visitors shall not be able to go to details of the listed services.
+1. Visitors shall not be able to go to details of the listed events.

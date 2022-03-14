@@ -27,17 +27,12 @@
 1. The user with admin role should be able to inactivate/cancel any request for an offer.
 1. The user with admin role should be able to inactivate any event.
 
-## Recommendation (Deniz)
-- followed göre öneri
-- behavior based - history göre
-- for new comers track from profile (friend activity ile de)
-- recommendation rating + önerilenlere başvuruyorsa ok
-
-Users will be able to get recommendations according to their applied services.
-Users will be able to get recommendations according to their followed friends' activities.
-Users will be able to get recommendations according to their recommendation rating.
-Users will be able to get recommendations according to their profile information if they are new comers.
-Usera shall be able to rate their recommendations.
+## Recommendation
+1. Users will be able to get recommendations according to their applied services.
+1. Users will be able to get recommendations according to their followed friends' activities.
+1. Users will be able to get recommendations according to their recommendation rating.
+1. Users will be able to get recommendations according to their profile information if they are new comers.
+1. Usera shall be able to rate their recommendations.
 
 
 

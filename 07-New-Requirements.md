@@ -70,6 +70,8 @@
 1. Users shall be able to delete their events until 24 hours left to delivery time.
 1. Users shall be able to delete any application for own event until 24 hours left to delivery time.
 1. Users shall not be able to see delivery date expired event on the main display.
+1. Users shall not be able to delete own services by directly clicking on just one delete button.
+1. Users shall not be able to delete own events by directly clicking on just one delete button.
 
 ## Communication (gizlilik konusu sorulacak)
 1. Service providers and accepted service takers shall be able to communicate with each other under the service.

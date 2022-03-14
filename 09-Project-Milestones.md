@@ -47,3 +47,5 @@ Notes:
 * meetings wiki düzenle
 * reqs düzenle
 * use case diagram düzenle
+
+* rich gets richer

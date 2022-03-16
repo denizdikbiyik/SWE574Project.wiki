@@ -38,3 +38,8 @@ Notes:
 * no rich gets richer, no rich gets poorer
 * one issue will be closed
 * logging ekle ve milestonea da ekle
+
+*
+* kendini admin yapamama
+* admin ise admin tagi görme
+* admin ise make ve remove admin butonları

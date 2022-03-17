@@ -40,7 +40,13 @@
 1. Users shall be able to search services by determining the distance according to the location they choose.
 1. Users shall be able to search services by delivery time.
 1. Users shall be able to search services by any word on the name and description.
-
+1. Users shall be able to search events according to tags.
+1. Users shall be able to search events by location on their profile.
+1. Users shall be able to search events according to the location they choose.
+1. Users shall be able to search events by determining the distance according to the location on their profile.
+1. Users shall be able to search events by determining the distance according to the location they choose.
+1. Users shall be able to search events by delivery time.
+1. Users shall be able to search events by any word on the name and description.
 
 ## History
 1. Users shall be able to see history of their created services.

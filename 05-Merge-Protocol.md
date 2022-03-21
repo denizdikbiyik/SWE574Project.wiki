@@ -15,7 +15,8 @@
 ## Cloning The Project
 1. To get the source code on your local machine, you can use `git init` command, and then `git clone https://github.com/denizdikbiyik/SWE574Project.git` command.
 1. This clone will get the main branch directly.
-1. To make the virtual environment, use `source myvenv/bin/activate`.
+1. To create virtual environment, use `python3 -m venv myvenv`.
+1. To activate the virtual environment, use `source myvenv/bin/activate`.
 1. To install the requirements, use `pip install -r requirements.txt`.
 1. On PGAdmin, create database CommUnitySocial.
 1. Use `python manage.py runserver` to run project.

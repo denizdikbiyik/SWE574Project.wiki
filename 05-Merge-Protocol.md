@@ -1,3 +1,4 @@
+# Protocol
 * No team member should commit their changes to the main branch.
 * To commit developments, there will be separate branches.
 * Before committing, code review will be done.

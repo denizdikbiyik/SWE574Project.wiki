@@ -12,10 +12,10 @@
 * In case there are branches that are not completed by the time of the merge, the team will check the completion status of the task and may request an update on the branch from the main branch.
 
 # Process
-1. To get the source code on your local machine, you can use git init command, and then git clone https://github.com/denizdikbiyik/SWE574Project.git command.
+1. To get the source code on your local machine, you can use `git init` command, and then `git clone https://github.com/denizdikbiyik/SWE574Project.git` command.
 1. This clone will get the main branch directly.
-1. To make the virtual environment, use source myvenv/bin/activate.
-1. To install the requirements, use pip install -r requirements.txt.
+1. To make the virtual environment, use `source myvenv/bin/activate`.
+1. To install the requirements, use `pip install -r requirements.txt`.
 1. On PGAdmin, create database CommUnitySocial.
-1. Use python manage.py runserver to run project.
+1. Use `python manage.py runserver` to run project.
 1. Open http://127.0.0.1:8000/.

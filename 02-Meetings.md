@@ -50,3 +50,12 @@
 * Sub tasks for requirements are decided.
 * Issues are decided for the sub tasks.
 * Tasks are assigned to responsible members. 
+
+# 9 - 18.03.22
+* We talked about the work we did with the separate two groups.
+* Upcoming tasks are talked too.
+
+# 10 - 21.03.22
+* Merge and pull request processes are seen on demo.
+* We concluded the admin and dashboard (without test) tasks.
+* We shared the new tasks for software design.

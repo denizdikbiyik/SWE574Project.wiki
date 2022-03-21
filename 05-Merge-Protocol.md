@@ -20,6 +20,7 @@
 1. To activate the virtual environment, use `source myvenv/bin/activate`.
 1. Open the project.
 1. To install the requirements, use `pip install -r requirements.txt`.
+1. To apply the changes on your database, use `python manage.py makemigrations` and then `python manage.py migrate`.
 1. Use `python manage.py runserver` to run project.
 1. Open http://127.0.0.1:8000/.
 ## Committing After Changes

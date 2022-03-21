@@ -15,11 +15,16 @@
 ## Cloning The Project
 1. To get the source code on your local machine, you can use `git init` command, and then `git clone https://github.com/denizdikbiyik/SWE574Project.git` command.
 1. This clone will get the main branch directly.
+1. On PGAdmin, create database CommUnitySocial.
 1. To create virtual environment, use `python3 -m venv myvenv`.
 1. To activate the virtual environment, use `source myvenv/bin/activate`.
+1. Open the project.
 1. To install the requirements, use `pip install -r requirements.txt`.
-1. On PGAdmin, create database CommUnitySocial.
 1. Use `python manage.py runserver` to run project.
 1. Open http://127.0.0.1:8000/.
 ## Committing After Changes
-1. 
+1. Open an issue or use existing one.
+1. Create a new branch for the feature you changed, `git checkout -b <featureDetail>`.
+1. For the changes you do, add the files. To do this , you can use `git add .` to add all the files you changed. If you have any setting or config change, do not use this command. You can just add your files by using `git add <file.py>`. You can add a folder too by using `git add <foldername>`.
+1. To commit the changes, take the issue name and number and use commit command like this: `git commit -m “Issue Name #number”`.
+1. To push, use the branch you created just now: `git push -u origin <featureDetail>`.

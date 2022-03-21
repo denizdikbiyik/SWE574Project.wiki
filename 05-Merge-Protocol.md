@@ -26,6 +26,8 @@
 1. Open http://127.0.0.1:8000/.
 ## Committing After Changes
 1. Open an issue or use existing one.
+1. Open another issue for test side.
+1. Make sure you wrote unit tests before the commit process.
 1. Create a new branch for the feature you changed, `git checkout -b <featureDetail>`.
 1. For the changes you do, add the files. To do this , you can use `git add .` to add all the files you changed. If you have any setting or config change, do not use this command. You can just add your files by using `git add <file.py>`. You can add a folder too by using `git add <foldername>`.
 1. To commit the changes, take the issue name and number and use commit command like this: `git commit -m “Issue Name #number”`.

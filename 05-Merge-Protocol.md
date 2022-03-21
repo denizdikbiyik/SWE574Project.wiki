@@ -32,3 +32,4 @@
 1. To push, use the branch you created just now: `git push -u origin <featureDetail>`.
 1. After this, go to Github and create pull request from featureDetail to main. Add the team members as reviewer, do not forget to link labels, link the project, add assignees. For the description, explain the changes you did and write the Issue Name and #number.
 1. Wait until all the reviewers confirm the pull request, after all confirm, merge it.
+1. Close the issue after merge.

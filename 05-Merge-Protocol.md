@@ -28,3 +28,5 @@
 1. For the changes you do, add the files. To do this , you can use `git add .` to add all the files you changed. If you have any setting or config change, do not use this command. You can just add your files by using `git add <file.py>`. You can add a folder too by using `git add <foldername>`.
 1. To commit the changes, take the issue name and number and use commit command like this: `git commit -m “Issue Name #number”`.
 1. To push, use the branch you created just now: `git push -u origin <featureDetail>`.
+1 After this, go to Github and create pull request from featureDetail to main. Add the team members as reviewer, do not forget to link labels, link the project, add assignees. For the description, explain the changes you did and write the Issue Name and #number.
+1. Wait until all the reviewers confirm the pull request, after all confirm, merge it.

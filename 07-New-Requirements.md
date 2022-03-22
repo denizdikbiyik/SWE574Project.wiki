@@ -120,6 +120,10 @@
 1. Users shall have a role called Admin User.
 1. The user with admin role shall be able to operate like regular users.
 1. The user with admin role shall be able to reach the admin dashboard.
+1. The user with admin role shall be able to see admin tag of any admin user on their profile.
+1. The user with admin role shall not be able to see remove admin button on own profile.
+1. The user with admin role shall be able to add any user as admin.
+1. The user with admin role shall be able to remove any user's admin role.
 
 ## Main Page
 1. Users shall be able to see featured services on the main page.

@@ -32,11 +32,6 @@
 
 Notes:
 * reqs düzenle
-* use case diagram düzenle + deadline kısmındaki wording ve tekrar
+* use case diagram düzenle
 * no rich gets richer, no rich gets poorer
 * logging ekle ve milestonea da ekle
-
-*
-* kendini admin yapamama
-* admin ise admin tagi görme
-* admin ise make ve remove admin butonları

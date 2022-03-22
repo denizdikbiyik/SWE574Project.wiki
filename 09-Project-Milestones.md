@@ -31,12 +31,9 @@
 
 
 Notes:
-* like button
-* class and sequence diagram
 * reqs düzenle
 * use case diagram düzenle + deadline kısmındaki wording ve tekrar
 * no rich gets richer, no rich gets poorer
-* one issue will be closed
 * logging ekle ve milestonea da ekle
 
 *

@@ -4,6 +4,7 @@
     - The Design Document
     - The Product Demonstration with the new features below:
       - Specific User Roles 
+      - Logging
       - The Admin Dashboard (Part 1 - service, application, event)
       - A communication channel for users linked to a specific user activity and like function
 * Milestone 2

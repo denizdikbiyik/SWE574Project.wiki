@@ -76,6 +76,10 @@
 ## Communication (gizlilik konusu sorulacak)
 1. Service providers and accepted service takers shall be able to communicate with each other under the service.
 1. Event providers and accepted event takers shall be able to communicate with each other under the event.
+1. Users shall be able to like the services.
+1. Users shall be able to like the events.
+1. Users shall be able to see how many likes are done for a service.
+1. Users shall be able to see how many likes are done for events.
 
 ## Notification
 1. Users shall be able to get notification when an application is done to their service.

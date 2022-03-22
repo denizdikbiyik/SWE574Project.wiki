@@ -35,4 +35,3 @@ Notes:
 * reqs düzenle
 * use case diagram düzenle
 * no rich gets richer, no rich gets poorer
-* logging ekle ve milestonea da ekle

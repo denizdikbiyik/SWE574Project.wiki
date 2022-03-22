@@ -5,7 +5,7 @@
     - The Product Demonstration with the new features below:
       - Specific User Roles 
       - The Admin Dashboard (Part 1 - service, application, event)
-      - A communication channel for users linked to a specific user activity
+      - A communication channel for users linked to a specific user activity and like function
 * Milestone 2
   - Deadline: 23.04.2022
   - Deliverables:

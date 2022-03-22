@@ -47,6 +47,8 @@
 1. Users shall be able to search events by determining the distance according to the location they choose.
 1. Users shall be able to search events by delivery time.
 1. Users shall be able to search events by any word on the name and description.
+1. Users shall not be able to get rich more if their service is taken more.
+1. Users shall not be able to get poor more if their service is not taken.
 
 ## History
 1. Users shall be able to see history of their created services.

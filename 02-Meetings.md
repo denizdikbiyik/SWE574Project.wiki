@@ -59,3 +59,7 @@
 * Merge and pull request processes are seen on demo.
 * We concluded the admin and dashboard (without test) tasks.
 * We shared the new tasks for software design.
+
+# 11 - 25.03.22 - TODO
+* Change milestone for like function.
+* Add milestone point for log after like and communication is done.

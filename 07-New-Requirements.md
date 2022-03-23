@@ -75,7 +75,7 @@
 1. Users shall not be able to delete own services by directly clicking on just one delete button.
 1. Users shall not be able to delete own events by directly clicking on just one delete button.
 
-## Communication (gizlilik konusu sorulacak)
+## Communication
 1. Service providers and accepted service takers shall be able to communicate with each other under the service.
 1. Event providers and accepted event takers shall be able to communicate with each other under the event.
 1. Users shall be able to like the services.

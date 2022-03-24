@@ -60,6 +60,20 @@
 * We concluded the admin and dashboard (without test) tasks.
 * We shared the new tasks for software design.
 
-# 11 - 25.03.22 - TODO
-* Change milestone for like function.
-* Add milestone point for log after like and communication is done.
+# 11 - 24.03.22
+* We changed the meeting date from Fridays to Thursdays.
+* We talked about the progress on milestone deliverables.
+* We will finish admin dashboard first part.
+* -
+* We will add log dictionary to the wiki.
+* We will add inactive status to the class diagram.
+* We will add isDeleted status to the django models and class diagram.
+* We will change the deletion functions for service, event and request as isDeleted true, instead of deleting it.
+* We will revise logs for deletions.
+* We will revise logs for credit exchanges to be for service item.
+* We will complete log tests.
+* We will decide the new function like's milestone.
+* -
+* We will add delivery time filter to the admin dashboard later.
+* We will decide new function location filter for admin dashboard's milestone later.
+* We will write requirements for admin dashboard location filter.

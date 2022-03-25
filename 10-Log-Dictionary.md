@@ -1,53 +1,53 @@
 ## Logging
 * ServiceCreateView:
-> log = operation="createservice", itemType="service", itemId=new_service.pk, userId=request.user
+> log: operation="createservice", itemType="service", itemId=new_service.pk, userId=request.user
 * ServiceDetailView:
-> log = operation="createserviceapplication", itemType="service", itemId=service.pk, userId=request.user
+> log: operation="createserviceapplication", itemType="service", itemId=service.pk, userId=request.user
 * ApplicationDeleteView:
-> log = operation="deleteserviceapplication", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
+> log: operation="deleteserviceapplication", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
 * ApplicationEditView:
-> log = operation="editserviceapplication", itemType="service", itemId=application.service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
+> log: operation="editserviceapplication", itemType="service", itemId=application.service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
 * ConfirmServiceTaken:
-> log = operation="confirmtaken", itemType="service", itemId=service.pk, userId=request.user
+> log: operation="confirmtaken", itemType="service", itemId=service.pk, userId=request.user
 * ConfirmServiceGiven:
-> log = operation="confirmgiven", itemType="service", itemId=service.pk, userId=request.user
+> log: operation="confirmgiven", itemType="service", itemId=service.pk, userId=request.user
 * CreditExchange:
-> log1 = operation="earncredit", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=service.creater.pk, userId=service.creater
+> log1: operation="earncredit", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=service.creater.pk, userId=service.creater
 
-> log2 = operation="spentcredit", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=application.applicant
+> log2: operation="spentcredit", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=application.applicant
 * ServiceEditView:
-> log = operation="editservice", itemType="service", itemId=service.pk, userId=request.user
+> log: operation="editservice", itemType="service", itemId=service.pk, userId=request.user
 * ServiceDeleteView:
-> log1 = operation="deleteserviceapplication", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=request.user
+> log1: operation="deleteserviceapplication", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=request.user
 
-> log2 = operation="deleteservice", itemType="service", itemId=service.pk, userId=request.user
+> log2: operation="deleteservice", itemType="service", itemId=service.pk, userId=request.user
 * EventCreateView:
-> log = operation="createevent", itemType="event", itemId=new_event.pk, userId=request.user
+> log: operation="createevent", itemType="event", itemId=new_event.pk, userId=request.user
 * EventApplicationDeleteView:
-> log = operation="deleteeventapplication", itemType="event", itemId=event.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
+> log: operation="deleteeventapplication", itemType="event", itemId=event.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=self.request.user
 * EventDetailView:
-> log = operation="createeventapplication", itemType="event", itemId=event.pk, userId=request.user
+> log: operation="createeventapplication", itemType="event", itemId=event.pk, userId=request.user
 * EventEditView:
-> log = operation="editevent", itemType="event", itemId=event.pk, userId=request.user
+> log: operation="editevent", itemType="event", itemId=event.pk, userId=request.user
 * EventDeleteView:
-> log1 = operation="deleteeventapplication", itemType="event", itemId=event.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=request.user
+> log1: operation="deleteeventapplication", itemType="event", itemId=event.pk, affectedItemType="user", affectedItemId=application.applicant.pk, userId=request.user
 
-> log2 = operation="deleteevent", itemType="event", itemId=event.pk, userId=request.user
+> log2: operation="deleteevent", itemType="event", itemId=event.pk, userId=request.user
 * ProfileEditView:
-> log = operation="editprofile", itemType="user", itemId=pk, userId=request.user
+> log: operation="editprofile", itemType="user", itemId=pk, userId=request.user
 * AddFollower:
-> log = operation="follow", itemType="user", itemId=follow_pk, userId=request.user
+> log: operation="follow", itemType="user", itemId=follow_pk, userId=request.user
 * RemoveFollower:
-> log = operation="unfollow", itemType="user", itemId=follow_pk, userId=request.user
+> log: operation="unfollow", itemType="user", itemId=follow_pk, userId=request.user
 * RemoveMyFollower:
-> log = operation="removemyfollower", itemType="user", itemId=follower_pk, userId=request.user
+> log: operation="removemyfollower", itemType="user", itemId=follower_pk, userId=request.user
 * RateUser:
-> log = operation="createrating", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=new_rating.rated.pk, userId=request.user
+> log: operation="createrating", itemType="service", itemId=service.pk, affectedItemType="user", affectedItemId=new_rating.rated.pk, userId=request.user
 * RateUserEdit:
-> log = operation="editrating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user
+> log: operation="editrating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user
 * RateUserDelete:
-> log = operation="deleterating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user
+> log: operation="deleterating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user
 * AddAdminView:
-> log = operation="addadmin", itemType="user", itemId=pk, userId=request.user
+> log: operation="addadmin", itemType="user", itemId=pk, userId=request.user
 * RemoveAdminView:
-> log = operation="removeadmin", itemType="user", itemId=pk, userId=request.user
+> log: operation="removeadmin", itemType="user", itemId=pk, userId=request.user

@@ -1,4 +1,12 @@
-## Logging
+## Logged Items
+* Operations:
+> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin
+* Item types:
+> service, event, user
+* Affected item types:
+> user
+
+## Logging Details
 * ServiceCreateView:
 > log: operation="createservice", itemType="service", itemId=new_service.pk, userId=request.user
 * ServiceDetailView:

@@ -82,3 +82,6 @@
 
 # 12 - 26.03.22
 * We had a session for testing.
+
+# 13 - 28.03.22
+* 

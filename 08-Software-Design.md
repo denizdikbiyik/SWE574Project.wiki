@@ -3,4 +3,4 @@
 
 
 # Class Diagram
-![ClassDiagram](https://i.ibb.co/Tc5NxPp/Class-Diagram.png)
+![ClassDiagram](https://i.ibb.co/JR0hNkh/Class-Diagram2.png)

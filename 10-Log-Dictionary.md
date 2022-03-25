@@ -46,7 +46,7 @@
 * RateUserEdit:
 > log = Log.objects.create(operation="editrating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user)
 * RateUserDelete:
-log = Log.objects.create(operation="deleterating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user)
+> log = Log.objects.create(operation="deleterating", itemType="service", itemId=rating.service.pk, affectedItemType="user", affectedItemId=rating.rated.pk, userId=request.user)
 * AddAdminView:
 > log = Log.objects.create(operation="addadmin", itemType="user", itemId=pk, userId=request.user)
 * RemoveAdminView:

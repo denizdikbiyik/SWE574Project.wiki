@@ -66,6 +66,7 @@
 * We will finish admin dashboard first part.
 * -
 * We will add log dictionary to the wiki.
+* We will revise log class on diagram.
 * We will add inactive status to the class diagram.
 * We will add isDeleted status to the django models and class diagram.
 * We will change the deletion functions for service, event and request as isDeleted true, instead of deleting it.

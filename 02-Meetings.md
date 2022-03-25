@@ -79,3 +79,6 @@
 * We will add delivery time filter to the admin dashboard later.
 * We will decide new function location filter for admin dashboard's milestone later.
 * We will write requirements for admin dashboard location filter.
+
+# 12 - 26.03.22
+* We had a session for testing.

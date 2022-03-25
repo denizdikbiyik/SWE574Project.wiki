@@ -69,7 +69,7 @@
 * We will revise log class on diagram.
 * We will add inactive status to the class diagram.
 * We will add isDeleted status to the django models and class diagram.
-* We will change the deletion functions for service, event and request as isDeleted true, instead of deleting it.
+* We will change the deletion functions for service and event as isDeleted true, instead of deleting it.
 * We will revise logs for deletions.
 * We will revise logs for credit exchanges to be for service item.
 * We will complete log tests.

@@ -74,6 +74,7 @@
 * We will revise logs for credit exchanges to be for service item.
 * We will complete log tests.
 * We will decide the new function like's milestone.
+* We will open issues for all tasks.
 * -
 * We will add delivery time filter to the admin dashboard later.
 * We will decide new function location filter for admin dashboard's milestone later.

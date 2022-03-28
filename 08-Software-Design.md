@@ -10,4 +10,5 @@
 # MOCKUP 
 _We continue to develop the needs/requirements of our project stakeholders_
 > _Within the second phase of the development of our project  one of the most important innovations is the admin dashboard._
-![](C:\Users\ehmit\Desktop\mockup)
+![mockup](https://user-images.githubusercontent.com/90937984/160378087-76dd07f2-b218-49ab-95d8-6856be20c512.png)
+

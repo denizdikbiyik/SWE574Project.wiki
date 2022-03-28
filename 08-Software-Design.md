@@ -11,7 +11,8 @@
 _We continue to develop the needs/requirements of our project stakeholders_
 > _Within the second phase of the development of our project  one of the most important innovations is the admin dashboard._
 > _The admin dashboard icon will be active for those granted with admin authorization._
-![mockup](https://user-images.githubusercontent.com/90937984/160378087-76dd07f2-b218-49ab-95d8-6856be20c512.png)
+![community_dashboard](https://user-images.githubusercontent.com/90937984/160396326-73a64061-de0e-42eb-9f05-068ce1437e7e.JPG)
+
 
 >_Admin dashboard detail screen is planned as it is shown below._
 ![admin _dashboard _detay](https://user-images.githubusercontent.com/90937984/160379266-aea9a577-d22e-43f6-a4c3-630be6f4d6cb.jpg)

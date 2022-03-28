@@ -11,11 +11,11 @@
 _We continue to develop the needs/requirements of our project stakeholders_
 > _Within the second phase of the development of our project  one of the most important innovations is the admin dashboard._
 > _The admin dashboard icon will be active for those granted with admin authorization._
-![community_dashboard](https://user-images.githubusercontent.com/90937984/160396326-73a64061-de0e-42eb-9f05-068ce1437e7e.JPG)
+![mockup](https://user-images.githubusercontent.com/90937984/160396800-1c2df72f-5be9-494b-84b3-9201c16c530c.png)
 
 
 >_Admin dashboard detail screen is planned as it is shown below._
-![admin _dashboard _detay](https://user-images.githubusercontent.com/90937984/160379266-aea9a577-d22e-43f6-a4c3-630be6f4d6cb.jpg)
+![community_dashboard](https://user-images.githubusercontent.com/90937984/160396326-73a64061-de0e-42eb-9f05-068ce1437e7e.JPG)
  
 > _Our other innovation is that users can see the communication screen._
 ![chatson](https://user-images.githubusercontent.com/90937984/160382806-57e99e2e-9317-4590-9d9b-ae121cdbb585.JPG)

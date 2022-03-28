@@ -22,5 +22,7 @@ _We continue to develop the needs/requirements of our project stakeholders_
 > _Our other innovation is that users can see the communication screen._
 ![chatson](https://user-images.githubusercontent.com/90937984/160382806-57e99e2e-9317-4590-9d9b-ae121cdbb585.JPG)
 
-# Sequence Diagram
-![Sequence Diagrams](https://user-images.githubusercontent.com/67108859/160394679-603c859f-ead3-4a3d-ab01-54d91f12698a.png)
+> _Recommendations window can be seen on the homepage by users. 
+![recommendations_mockup](https://user-images.githubusercontent.com/90937984/160395226-77cf3641-0859-41eb-badb-a98443fc10f1.JPG)
+
+

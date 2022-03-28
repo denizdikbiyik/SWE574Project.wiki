@@ -7,7 +7,7 @@
 
 
 
-# MOCKUP 
+# MockUp
 _We continue to develop the needs/requirements of our project stakeholders_
 > _Within the second phase of the development of our project  one of the most important innovations is the admin dashboard._
 > _The admin dashboard icon will be active for those granted with admin authorization._

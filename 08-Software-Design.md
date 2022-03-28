@@ -19,6 +19,6 @@ _We continue to develop the needs/requirements of our project stakeholders_
 
 ![admin _dashboard _detay](https://user-images.githubusercontent.com/90937984/160379266-aea9a577-d22e-43f6-a4c3-630be6f4d6cb.jpg)
  
-> _ Our other innovation is that users can see the communication screen._
+> _Our other innovation is that users can see the communication screen._
 ![chatson](https://user-images.githubusercontent.com/90937984/160382806-57e99e2e-9317-4590-9d9b-ae121cdbb585.JPG)
 

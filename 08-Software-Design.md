@@ -1,6 +1,9 @@
 # Use Case Diagram
 ![UseCaseDiagram](https://i.ibb.co/V30zgLF/Use-Case-Diagram2.png)
 
+# Admin Dashboard Use Case Diagram
+![Admin_Sequence](https://user-images.githubusercontent.com/92436207/160398308-c3b2be7d-b5bc-4974-94a0-a9046d6359a2.png)
+
 
 # Class Diagram
 ![ClassDiagram](https://i.ibb.co/JR0hNkh/Class-Diagram2.png)

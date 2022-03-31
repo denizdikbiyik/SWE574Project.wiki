@@ -6,7 +6,6 @@
 
 
 ## Deniz:
-* Toplantı yolla - issue aç
 * eski repodan seqs diag buraya kopyala
 * eski repodan mockup kopyala
 * meeting note güncelle

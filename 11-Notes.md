@@ -45,4 +45,4 @@ Toplantı yolla
 
 —-
 
-emre yeni commit pr 
+From S Uskudarli to everyone: Last day of class is 24 May. So for use 23rd May. And expected final delivery is 30 May. Not first week of June.

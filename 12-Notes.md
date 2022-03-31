@@ -12,7 +12,6 @@
 * eski repodan mockup kopyala
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
-* Milestoneları güncelle
 
 
 ## Sultan:

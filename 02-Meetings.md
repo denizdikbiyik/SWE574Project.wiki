@@ -84,10 +84,14 @@
 * We had a session for testing.
 
 # 13 - 28.03.22
-* 
+* Customer first presentation is decided.
+* Talked a bit on sequence diagrams.
+* Merges are done and conflicts are removed.
 
 # 14 - 31.03.22
-* 
+* Continuity is talked.
+* Milestones are updated with the new deadline.
+* New tasks are divided.
 
 # 15 - 02.04.22
 * 

@@ -1,7 +1,6 @@
 # Ctesi 18:00 toplantı
 
 ## ToDo:
-* Deniz: Service event isActive ekle, default true
 * Alper: Week month filter test düzeltilecek 
 * Emre: corrections atacak
 

@@ -24,5 +24,5 @@ _We continue to develop the needs/requirements of our project stakeholders_
 > _Recommendations window can be seen on the homepage by users._ 
 
 
-![recommendations_mockup](https://user-images.githubusercontent.com/90937984/161278627-fa33bb75-0064-41c3-8698-a2ff9be752ee.JPG)
+![sComMPCK](https://user-images.githubusercontent.com/90937984/161278741-752c29e0-6d88-473e-8a75-4bc526c406b5.jpg)
 

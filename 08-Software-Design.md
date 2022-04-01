@@ -22,6 +22,7 @@ _We continue to develop the needs/requirements of our project stakeholders_
 ![chatson](https://user-images.githubusercontent.com/90937984/160382806-57e99e2e-9317-4590-9d9b-ae121cdbb585.JPG)
 
 > _Recommendations window can be seen on the homepage by users._ 
-![recommendations_mockup](https://user-images.githubusercontent.com/90937984/160395226-77cf3641-0859-41eb-badb-a98443fc10f1.JPG)
 
+
+![recommendations_mockup](https://user-images.githubusercontent.com/90937984/161278627-fa33bb75-0064-41c3-8698-a2ff9be752ee.JPG)
 

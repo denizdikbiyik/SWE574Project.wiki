@@ -6,13 +6,14 @@
       - Specific User Roles 
       - Logging
       - The Admin Dashboard (Part 1 - service, application, event)
-      - A communication channel for users linked to a specific user activity and like function
+      - A communication channel for users linked to a specific user activity
 * Milestone 2
   - Deadline: 23.04.2022
   - Deliverables:
     - The Deployed Product with the new features below:
       - The Admin Dashboard (Part 2 - online users, featured event, deactivate user, complaint notification)
       - The Search Engine
+      - Like function
 * Milestone 3
   - Deadline: 21.05.2022
   - Deliverables:

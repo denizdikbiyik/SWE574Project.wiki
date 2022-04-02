@@ -28,6 +28,20 @@ Register
 ![Register](https://i.ibb.co/YLGCWYq/7-Register.png)
 Search Event
 ![Event Search](https://i.ibb.co/TvYqpQb/8-Events-Search.png)
+Give Feedback
+![Give Feedback](https://i.ibb.co/M2pxy7R/9-Give-Feedback.png)
+Timeline
+![Timeline](https://i.ibb.co/prCNHqj/1-Timeline.png)
+Create Service
+![Create Offer](https://i.ibb.co/XVc2DbN/2-Create-Offer.png)
+My Service
+![My Offer](https://i.ibb.co/hcs1T85/3-My-Offer.png)
+Search Service
+![Search Offer](https://i.ibb.co/J7BJjjY/4-Offers-Search.png)
+Request Service
+![Suggest Offer](https://i.ibb.co/n3kBngN/5-Suggest-Offer.png)
+Service Details
+![Offer Details](https://i.ibb.co/BTQwRtR/6-Offer-Details.png)
 
 
 _We continue to develop the needs/requirements of our project stakeholders_

@@ -20,6 +20,7 @@
 * Mock data, çoklu data üretme bakılacak.
 * User acceptance test, integration test konuşulacak.
 ## Topic:
+* Adminse servis event communication request application edit delete falan her şey açık olacak
 * admin dashboard genel sayfa eklenecek
 * User civar ve tarih ile filtre
 * Çok kişi match oldu

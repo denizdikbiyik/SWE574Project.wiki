@@ -1,5 +1,5 @@
 * Milestone 1
-  - Deadline: 02.04.2022
+  - Deadline: 03.04.2022
   - Deliverables:
     - The Design Document
     - The Product Demonstration with the new features below:

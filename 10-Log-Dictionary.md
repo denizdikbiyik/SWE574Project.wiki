@@ -1,6 +1,6 @@
 ## Logged Items
 * Operations:
-> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin
+> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin, createservicecommunication, createeventcommunication
 * Item types:
 > service, event, user
 * Affected item types:
@@ -59,3 +59,7 @@
 > log: operation="addadmin", itemType="user", itemId=pk, userId=request.user
 * RemoveAdminView:
 > log: operation="removeadmin", itemType="user", itemId=pk, userId=request.user
+* ServiceDetailCommunicationView:
+> log = operation="createservicecommunication", itemType="service", itemId=service.pk, userId=request.user
+* EventDetailCommunicationView:
+> log = operation="createeventcommunication", itemType="event", itemId=event.pk, userId=request.user

@@ -5,6 +5,21 @@
 ![ClassDiagram](https://i.ibb.co/JR0hNkh/Class-Diagram2.png)
 
 # Sequence Diagrams
+![CreateService](https://i.ibb.co/RYzPRw6/Create-Service.png)
+![EditService](https://i.ibb.co/xMfdXkj/Edit-Service.png)
+![DeleteService](https://i.ibb.co/2Wq3jZ9/Delete-Service.png)
+![SearchService](https://i.ibb.co/9cvvDcM/Search-Service.png)
+![RequestService](https://i.ibb.co/VYKPhtv/Request-Service.png)
+![CreateEvent](https://i.ibb.co/dJ1Qh0Z/Create-Event.png)
+![EditEvent](https://i.ibb.co/y41sfbM/Edit-Event.png)
+![DeleteEvent](https://i.ibb.co/0fL4PMg/Delete-Event.png)
+![RateUser](https://i.ibb.co/4T6gYPK/RateUser.png)
+![EditRating](https://i.ibb.co/LS8Zwb9/Edit-Rating.png)
+![DeleteRating](https://i.ibb.co/NCsr1sx/Delete-Rating.png)
+![ApplyService](https://i.ibb.co/z7qQhzC/Apply-Service.png)
+![ApplyEvent](https://i.ibb.co/jW4Ty9w/Apply-Event.png)
+![FollowUser](https://i.ibb.co/bJ3vByZ/Follow.png)
+![UnfollowUser](https://i.ibb.co/tqMt0J1/Unfollow.png)
 ![Admin_Sequence](https://user-images.githubusercontent.com/92436207/160398308-c3b2be7d-b5bc-4974-94a0-a9046d6359a2.png)
 ![Sequence Diagrams](https://user-images.githubusercontent.com/67108859/160394679-603c859f-ead3-4a3d-ab01-54d91f12698a.png)
 

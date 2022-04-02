@@ -13,12 +13,6 @@
 * communication yap
 
 
-## Sultan:
-* mockupta son sayfada da admin dash butonu
-* recommend gibi featured da eklenecek
-* like butonu
-
-
 
 
 ## Topic:

@@ -9,6 +9,7 @@
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 * communication yap
+* milestoneları wikidekine göre güncelle
 
 
 
@@ -19,6 +20,7 @@
 * Mock data, çoklu data üretme bakılacak.
 * User acceptance test, integration test konuşulacak.
 ## Topic:
+* admin dashboard genel sayfa eklenecek
 * User civar ve tarih ile filtre
 * Çok kişi match oldu
 * Sıralama, rich richer.

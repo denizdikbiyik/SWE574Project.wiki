@@ -24,6 +24,12 @@
 ![Sequence Diagrams](https://user-images.githubusercontent.com/67108859/160394679-603c859f-ead3-4a3d-ab01-54d91f12698a.png)
 
 # MockUp
+Register
+![Register](https://i.ibb.co/YLGCWYq/7-Register.png)
+Search Event
+![Event Search](https://i.ibb.co/TvYqpQb/8-Events-Search.png)
+
+
 _We continue to develop the needs/requirements of our project stakeholders_
 > _Within the second phase of the development of our project  one of the most important innovations is the admin dashboard._
 > _The admin dashboard icon will be active for those granted with admin authorization._

@@ -1,4 +1,4 @@
-# Ctesi 18:00 toplantı
+# Pazar 16:00 toplantı
 
 ## ToDo:
 * Alper: Week month filter test düzeltilecek 

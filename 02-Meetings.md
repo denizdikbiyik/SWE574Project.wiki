@@ -94,4 +94,10 @@
 * New tasks are divided.
 
 # 15 - 02.04.22
+* Communication function is finished and discussed for services.
+* Admin dashboard design improvements are discussed.
+* Missing tasks are discussed and talked about the time to finish.
+* Customer presentation scenarios are discussed.
+
+# 16 - 03.04.22
 * 

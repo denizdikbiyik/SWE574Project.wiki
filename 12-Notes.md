@@ -6,8 +6,6 @@
 
 
 ## Deniz:
-* eski repodan seqs diag buraya kopyala (log ve notification da var mı)
-* eski repodan mockup kopyala
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 * communication yap

@@ -2,14 +2,12 @@
 
 ## ToDo:
 * Alper: Week month filter test düzeltilecek 
-* Emre: corrections atacak
 
 
 ## Deniz:
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 * communication yap
-* milestoneları wikidekine göre güncelle
 
 
 

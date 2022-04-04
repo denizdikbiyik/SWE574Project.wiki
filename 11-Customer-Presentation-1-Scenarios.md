@@ -1,7 +1,6 @@
 ## Users for Scenarios
 
 ### User 1: Admin
-
 * Username: communityadmin
 * Name: Community
 * Last Name: Admin
@@ -14,7 +13,6 @@
 * follows: all
 
 ### User 2: Deniz
-
 * Username: deniz.dikbiyik
 * Name: Deniz
 * Last Name: Dikbıyık
@@ -27,7 +25,6 @@
 * follows: suzan, alper
 
 ### User 3: Muhammed
-
 * Username: muhammed.genc
 * Name: Muhammed
 * Last Name: Genç
@@ -40,7 +37,6 @@
 * follows: -
 
 ### User 4: Emre
-
 * Username: emre.erkaslan
 * Name: Emre
 * Last Name: Erkaslan
@@ -53,7 +49,6 @@
 * follows: halide
 
 ### User 5: Sultan
-
 * Username: sultan.turker
 * Name: Sultan
 * Last Name: Türker Önemli
@@ -66,7 +61,6 @@
 * follows: admin, muhammed
 
 ### User 6: Alper
-
 * Username: alper.turgal
 * Name: Alper
 * Last Name: Alper Turgal
@@ -79,7 +73,6 @@
 * follows: admin, deniz
 
 ### User 7: Suzan
-
 * Username: suzannn
 * Name: Suzan
 * Last Name: Üsküdarlı
@@ -92,7 +85,6 @@
 * follows: admin, deniz, muhammed, emre, alper, sultan
 
 ### User 8: Mecnun
-
 * Username: Dog_Lover
 * Name: Mecnun
 * Last Name: Çınar
@@ -105,7 +97,6 @@
 * follows: admin, suzan
 
 ### User 9: Halide
-
 * Username: halide.edip
 * Name: Halide
 * Last Name: Edip
@@ -118,7 +109,6 @@
 * follows: -
 
 ### User 10: Ahmet
-
 * Username: ahmet.hamdi
 * Name: Ahmet
 * Last Name: Hamdi
@@ -131,7 +121,6 @@
 * follows: emre, mecnun, yaşar
 
 ### User 11: Yaşar
-
 * Username: yasar.kemal
 * Name: Yaşar
 * Last Name: Kemal
@@ -144,7 +133,6 @@
 * follows: -
 
 ### User 12: Afife
-
 * Username: afife.jale
 * Name: Afife
 * Last Name: Jale
@@ -155,3 +143,7 @@
 * location: Cihangir
 * isadmin: No
 * follows: admin, suzan
+
+-----------------------------
+
+## Service-Event-Scenarios

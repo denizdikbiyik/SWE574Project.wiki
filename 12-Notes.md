@@ -31,41 +31,52 @@
 ## -----------------------------
 ## Sunumdan
 
-Design
-Admin remove tehlikeli - two admin agree koy remove için
-İki katman???
-
-Rating…
-
-Communication delete buton çok büyük - belki tikle ve delete
-
-Pagination olacak dedik, her sayfada 10 item
-
-Toplam kullanıcı sayısını gösterdiğin yer olacak dedik
-
-Detay sayfasında activity type yerine timeline yaz ve açıklama düşün daha anlaşılır olsun
-Summary olsun başvuran sayısı approved sayısı
-Not approved / pending de göster application > düzgün göster
-Edit yerine de modify falan göster
-
-Status - aktif ve date ayrımı olacak dedik
-
-Tarihi geçmişleri gösterme gibi search ekle
+* Design
+* Admin remove tehlikeli - two admin agree koy remove için
+* İki katman???
 
 
-Adminde search detay olacak
-
-Tag ile Wikidata bağlanacak
-Tags did not exist before - yeni type service için - önceden yapılmamış gelirse
-
-Milestone 1 için:
-Requirements - design - scenario gibe şeyleri 
-Email ve slack
-Sunday Saturday
+* Rating…
 
 
-Sequence güncellenecek
-Requirementlar artır
-Senaryoları da ekle
+* Communication delete buton çok büyük - belki tikle ve delete
 
 
+* Pagination olacak dedik, her sayfada 10 item
+
+
+* Toplam kullanıcı sayısını gösterdiğin yer olacak dedik
+
+
+* Detay sayfasında activity type yerine timeline yaz ve açıklama düşün daha anlaşılır olsun
+* Summary olsun başvuran sayısı approved sayısı
+* Not approved / pending de göster application > düzgün göster
+* Edit yerine de modify falan göster
+
+
+* Status - aktif ve date ayrımı olacak dedik
+
+
+* Tarihi geçmişleri gösterme gibi search ekle
+
+
+
+
+* Adminde search detay olacak
+
+
+* Tag ile Wikidata bağlanacak
+* Tags did not exist before - yeni type service için - önceden yapılmamış gelirse
+
+
+* Milestone 1 için:
+* Requirements - design - scenario gibe şeyleri 
+* Email ve slack
+* Sunday Saturday
+
+
+
+
+* Sequence güncellenecek
+* Requirementlar artır
+* Senaryoları da ekle

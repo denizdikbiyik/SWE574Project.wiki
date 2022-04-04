@@ -100,4 +100,12 @@
 * Customer presentation scenarios are discussed.
 
 # 16 - 03.04.22
+* Small bugs are fixed.
+* Customer scenarios are discussed.
+
+# 17 - 04.04.22
+* Customer presentation 1 is done.
+* New features are discussed.
+
+# 18 - 07.04.22
 * 

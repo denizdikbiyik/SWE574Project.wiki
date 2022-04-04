@@ -12,7 +12,8 @@ bio: Was born as the admin of this wonderful community.
 location: Acıbadem
 isadmin: Yes
 follows: all
-----------------------------------------
+
+
 ### User 2: Deniz
 
 Username: deniz.dikbiyik
@@ -25,7 +26,8 @@ bio: Hairdresser, scuba diver.
 location: Üsküdar
 isadmin: Yes
 follows: suzan, alper
-----------------------------------------
+
+
 ### User 3: Muhammed
 
 Username: muhammed.genc

@@ -2,8 +2,8 @@
 
 ### User 1: Admin
 
-Username: communityadmin
-Name: Community
+_Username: communityadmin
+_Name: Community
 Last Name: Admin
 email: admin@community.com
 date joined: 24.03.2022
@@ -12,7 +12,6 @@ bio: Was born as the admin of this wonderful community.
 location: Acıbadem
 isadmin: Yes
 follows: all
-
 
 ### User 2: Deniz
 
@@ -26,7 +25,6 @@ bio: Hairdresser, scuba diver.
 location: Üsküdar
 isadmin: Yes
 follows: suzan, alper
-
 
 ### User 3: Muhammed
 

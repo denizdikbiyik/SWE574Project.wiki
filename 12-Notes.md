@@ -33,7 +33,7 @@
 
 Design
 Admin remove tehlikeli - two admin agree koy remove için
-Muhammed iki katman dedi :(
+İki katman???
 
 Rating…
 

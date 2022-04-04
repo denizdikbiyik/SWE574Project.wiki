@@ -1,5 +1,3 @@
-# Pazar 16:00 toplantı
-
 ## ToDo:
 * Alper: Week month filter test düzeltilecek 
 
@@ -7,7 +5,6 @@
 ## Deniz:
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
-* communication yap
 
 
 

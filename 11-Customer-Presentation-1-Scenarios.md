@@ -2,28 +2,64 @@
 
 ### User 1: Admin
 
-_ Username: communityadmin
-_ Name: Community
+Username: communityadmin
+
+
+Name: Community
+
+
 Last Name: Admin
+
+
 email: admin@community.com
+
+
 date joined: 24.03.2022
+
+
 birthdate: 03.10.2021
+
+
 bio: Was born as the admin of this wonderful community.
+
+
 location: Acıbadem
+
+
 isadmin: Yes
+
+
 follows: all
 
 ### User 2: Deniz
 
 Username: deniz.dikbiyik
+
+
 Name: Deniz
+
+
 Last Name: Dikbıyık
+
+
 email: deniz.dikbiyik@community.com
+
+
 birthdate: 04.06.1993
+
+
 date joined: 05.03.2022
+
+
 bio: Hairdresser, scuba diver.
+
+
 location: Üsküdar
+
+
 isadmin: Yes
+
+
 follows: suzan, alper
 
 ### User 3: Muhammed

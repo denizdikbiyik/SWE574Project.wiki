@@ -147,3 +147,85 @@
 -----------------------------
 
 ## Service-Event-Scenarios
+
+### Service scenario 1: shogi
+* Creator: emre.erkaslan
+* Service Name: Are you ready for a challenge? Shogi for beginners.
+* Service Desc: Got bored of chess, checkers or go? Are you in need of a real challenge? Then check out my shogi course for the very beginners. I want to teach the basics of shogi in a one-hour-course to one interested person. 
+So what is shogi? Simply put, it is the Japanese version of chess. But with a bigger board, more pieces and challenging moves and rules.
+The course will take place in Boğazici University Güney Meydan on April 17, at 3.00 pm.
+* Service Date: 17.04.2022 15:00
+* Duration: 1 Hour
+* Location: Boğaziçi Uni Güney Meydan
+* Capacity: 1
+* Applications: suzannn, muhammed.genc, alper.turgal, community.admin
+* Approved: muhammed.genc
+* Rejected: community.admin
+* Communication: muhammed writes, emre writes, muhammed writes, muhammed deletes, muhammed writes, emre deletes, emre writes
+
+### Service scenario 2: içli köfte
+* Creator: yasar.kemal
+* Service Name: İçli Köfte
+* Service Desc: Want to learn how to cook içli köfte? I would like to teach two persons how to cook it in my own restaurant at Balat. This tuesday, after working hours, I will personally invite the two applicants to my restaurant at Balat and show how to cook içli Köfte. Go on and apply now.
+* Service Date: 05.04.2022 17:00
+* Duration: 2 Hour
+* Location: Balat Yaşar Restaurant
+* Capacity: 2
+* Applications: halide.edip, suzannn, muhammed.genc, deniz.dikbiyik, sultan.türker
+* Approved: deniz.dikbiyik, sultan.türker
+* Rejected: halide.edip
+* Communication: sultan writes, yaşar writes, deniz writes, deniz writes, deniz deletes, yaşar writes
+
+### Service scenario 3: walk the dog
+* Creator: Dog_Lover
+* Service Name: I want to walk your dog.
+* Service Desc: Looking for someone to walk your dog for you? This wednesday at 09.00 am I will be free and willing to accompany a dog for a daily walk. I love dogs. They are the most adorable creatures for me. They all have different characters and I love to know as many dogs as I can. I live near Göztepe Parkı and will take your dog out to Göztepe Parkı for a walk and play together. If you don't have time in the morning to take your dog out, get in contact with me.
+* Service Date: 23.03.2022 09:00
+* Duration: 1 Hour
+* Location: Göztepe Parkı
+* Capacity: 1
+* Applications: muhammed.genc
+* Approved: muhammed.genc
+* Rejected: -
+* Communication: -
+* Handshake: Yes
+* Credits: muhammed -1, mecnun +1
+* Rating: 5
+* Comment: muhammed writes
+
+### Service scenario 4: ney
+* Creator: afife.jale
+* Service Name: Let's blow Ney together.
+* Service Desc: Ney is one of the oldest wind instrument with the history of nearly 5 thousand years. It is mostly used in tasawwuf. If you are interested in this instrument and want to learn how to blow one, join me at Sepetçiler Kasrı on April 30 at 10.00 am. I would like to teach about this instrument to two persons for one hour.
+* Service Date: 30.04.2022 10:00
+* Duration: 1 Hour
+* Location: Sepetçiler Kasrı
+* Capacity: 2
+* Applications: -
+* Approved: -
+* Rejected: -
+* Communication: -
+
+### Event scenario 1: juggling
+* Creator: suzannn
+* Event Name: Let's meet the spring with juggling!
+* Event Desc:The spring has finally appeared. I am organizing an event with the help of BUYAŞAT (Boğaziçi Üniversitesi Yaratıcılık ve Şaklabanlık Topluluğu) for those who love juggling, has some interest in it or want to learn what it is. Grab your balls, clubs, rings, sticks, diabolo, poi and come join us at Maçka Parkı on April 16, from 2.00 pm to 7.00 pm.
+Beginners don't worry, we will have some extra balls for you as well.
+This event is open for 20 attendants.
+* Event Date: 16.04.2022 14:00
+* Duration: 5 Hours
+* Location: Maçka Parkı
+* Capacity: 20
+* Applications: muhammed.genc, alper.turgal, emre.erkaslan, halide.edip, yasar.kemal, ahmet.hamdi, afife.jale
+* Communication: alper writes, suzan writes, ahmet writes, halide writes, ahmet deletes
+
+### Event scenario 2: origami
+* Creator: ahmet.hamdi
+* Event Name: Origami session for your children
+* Event Desc: As Nitto we are organizing an origami event for children at Boğaziçi University in the Childrens' Day. In this four-hour event, we expect 5 parents to bring their children. During the event, we will teach children how to make some simple origami in an entertaining way. At the end of the event, we will present the origami your children made and some we make during the event. We promise it will be a day that your children will never forget.
+* Event Date: 23.04.2022 15:00
+* Duration: 4 Hours
+* Location: Boğaziçi University
+* Capacity: 5
+* Applications: sultan.türker, Dog_Lover, halide.edip, yasar.kemal, community.admin
+* Communication: sultan writes, halide writes, ahmet writes, yaşar writes, admin writes, admin deletes

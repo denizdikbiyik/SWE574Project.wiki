@@ -2,8 +2,8 @@
 
 ### User 1: Admin
 
-_Username: communityadmin
-_Name: Community
+_ Username: communityadmin
+_ Name: Community
 Last Name: Admin
 email: admin@community.com
 date joined: 24.03.2022

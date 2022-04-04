@@ -76,16 +76,18 @@
 1. Users shall not be able to delete own events by directly clicking on just one delete button.
 
 ## Communication
-1. Service providers, accepted service takers and admins shall be able to communicate with each other under the service.
-1. Event providers, accepted event takers and admins shall be able to communicate with each other under the event.
-1. Communication messages shall be visible to admins, accepted users and owners of the relevant activity.
+1. Service providers, accepted service takers and users with admin role shall be able to communicate with each other under the service.
+1. Event providers, accepted event takers and users with admin role shall be able to communicate with each other under the event.
+1. Communication messages shall be visible to users with admin role, accepted users and owners of the relevant activity.
 1. Users shall be able to like the services.
 1. Users shall be able to like the events.
 1. Users shall be able to see how many likes are done for a service.
 1. Users shall be able to see how many likes are done for events.
+1. Service owners shall be able to delete their communication messages posted under the service.
 1. Accepted service takers shall be able to delete their communication messages posted under a service.
+1. Event owners shall be able to delete their communication messages posted under the service.
 1. Accepted event takers admins shall be able to delete their communication messages posted under an event.
-1. Admins shall be able to delete all communication messages.
+1. Users with admin role shall be able to delete all communication messages.
 1. Communication messages shall show the name of the message sender, the time of the message and the message itself.
 
 ## Notification

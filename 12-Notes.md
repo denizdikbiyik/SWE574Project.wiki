@@ -1,10 +1,13 @@
 ## ToDo:
 * PR açarken hep requirementları güncelleyelim.
+* Gölge milestone tarihi ve test!!!
 
 
 
 
 ## Deniz:
+* muhammed test notlarını atacak
+* whatsapptan gelen reqs wiki ekle.
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 

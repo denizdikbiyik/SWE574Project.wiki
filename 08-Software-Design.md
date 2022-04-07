@@ -21,7 +21,16 @@
 ![FollowUser](https://i.ibb.co/bJ3vByZ/Follow.png)
 ![UnfollowUser](https://i.ibb.co/tqMt0J1/Unfollow.png)
 ![Admin_Sequence](https://user-images.githubusercontent.com/92436207/160398308-c3b2be7d-b5bc-4974-94a0-a9046d6359a2.png)
-![Sequence Diagrams](https://user-images.githubusercontent.com/67108859/160394679-603c859f-ead3-4a3d-ab01-54d91f12698a.png)
+![AddFeatured](https://user-images.githubusercontent.com/67108859/162186315-bcb59887-c8ed-45ad-be7c-0931ced54ca6.png)
+![DeleteFeatured](https://user-images.githubusercontent.com/67108859/162186312-0beb0aab-5057-4de0-891a-a66e4ad83af8.png)
+![CreateRecommendation](https://user-images.githubusercontent.com/67108859/162186298-b4c1e615-5054-4728-82fc-1f00966d5d2f.png)
+![ConfirmRecommendation](https://user-images.githubusercontent.com/67108859/162186286-7aa43f2e-adc4-4128-b6f2-b3186a5e8474.png)
+![DeleteRecommendation](https://user-images.githubusercontent.com/67108859/162186294-900464e8-22c6-4ba1-9b0a-954d39329baa.png)
+![AddLike](https://user-images.githubusercontent.com/67108859/162186302-8a42cdf3-d9ab-4845-b297-d8ef3bc75acc.png)
+![RemoveLike](https://user-images.githubusercontent.com/67108859/162186301-e342565e-5ec5-4987-946e-ebc60ee503a2.png)
+![AddMessage](https://user-images.githubusercontent.com/67108859/162186305-c1c24495-7298-43b2-bdca-e15a339ff97a.png)
+![EditMessage](https://user-images.githubusercontent.com/67108859/162186307-2e648a5e-545d-4f4c-9bcc-f7b8ee9e7100.png)
+![DeleteMessage](https://user-images.githubusercontent.com/67108859/162186310-fe509ae9-eabe-4c8b-83ca-08db745498dd.png)
 
 # MockUp
 Register

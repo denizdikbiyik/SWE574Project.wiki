@@ -1,6 +1,7 @@
 ## ToDo:
 * PR açarken hep requirementları güncelleyelim.
 * Gölge milestone tarihi ve test!!!
+* Demo demosu yapmaya devam edelim :)
 
 
 

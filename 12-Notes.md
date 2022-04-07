@@ -28,28 +28,34 @@
 ## ------------------------------------------------------------------------------------------------------------
 ## Sunumdan
 
+* (Deniz Muhammed)
 * Design
 * Admin remove tehlikeli - two admin agree koy remove için
 * İki katman???
 
 ----------------------------
 
+* (???)
 * Rating…
 
 ----------------------------
 
+* (Deniz) - butonlar aynı hizada olsun
 * Communication delete buton çok büyük - belki tikle ve delete
 
 ----------------------------
 
+* (Alper)
 * Pagination olacak dedik, her sayfada 10 item
 
 ----------------------------
 
+* (Deniz Muhammed)
 * Toplam kullanıcı sayısını gösterdiğin yer olacak dedik
 
 ----------------------------
 
+* (Muhammed) + Deniz > başvuruları silme konusunu da düşün
 * Detay sayfasında activity type yerine timeline yaz ve açıklama düşün daha anlaşılır olsun
 * Summary olsun başvuran sayısı approved sayısı
 * Not approved / pending de göster application > düzgün göster
@@ -57,20 +63,22 @@
 
 ----------------------------
 
+* (Deniz Muhammed) + ana alanda date passed olarak göster
 * Status - aktif ve date ayrımı olacak dedik
 
 ----------------------------
 
+* (Alper Emre Sultan)
 * Tarihi geçmişleri gösterme gibi search ekle
-
 
 ----------------------------
 
-
+* (Alper Emre Sultan) > keyword ve location search
 * Adminde search detay olacak
 
 ----------------------------
 
+* (API bu bağlanacak)
 * Tag ile Wikidata bağlanacak
 * Tags did not exist before - yeni type service için - önceden yapılmamış gelirse
 
@@ -85,6 +93,6 @@
 ----------------------------
 
 
-* Sequence güncellenecek
+* Sequence güncellenecek (Alper + Emre)
 * Requirementlar artır
 * Senaryoları da ekle

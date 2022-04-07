@@ -108,4 +108,7 @@
 * New features are discussed.
 
 # 18 - 07.04.22
-* 
+* New requirements are discussed from the customer demo.
+* Sequence diagram updates are checked.
+
+# 19 - 11.04.22

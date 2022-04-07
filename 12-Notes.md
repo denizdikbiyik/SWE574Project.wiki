@@ -8,7 +8,6 @@
 
 ## Deniz:
 * muhammed test notlarını atacak
-* whatsapptan gelen reqs wiki ekle.
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 
@@ -100,8 +99,6 @@
 
 
 * Sequence güncellenecek (Alper + Emre)
-* Requirementlar artır
-* Senaryoları da ekle
 
 ----------------------------
 

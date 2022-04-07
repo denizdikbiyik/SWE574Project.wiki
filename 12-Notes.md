@@ -58,7 +58,7 @@
 * (Muhammed) + Deniz > başvuruları silme konusunu da düşün
 * Detay sayfasında activity type yerine timeline yaz ve açıklama düşün daha anlaşılır olsun
 * Summary olsun başvuran sayısı approved sayısı
-* Not approved / pending de göster application > düzgün göster
+* Not approved / pending de göster application > düzgün göster >>>> approved, pending, rejected olmalı
 * Edit yerine de modify falan göster
 
 ----------------------------

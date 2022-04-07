@@ -101,3 +101,8 @@
 * Sequence güncellenecek (Alper + Emre)
 * Requirementlar artır
 * Senaryoları da ekle
+
+----------------------------
+
+* https://www.youtube.com/watch?v=6L6LkDd3gTs
+* https://gist.github.com/baskaufs/4483157f07341d7de9005561355c3487

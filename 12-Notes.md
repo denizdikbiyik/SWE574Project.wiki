@@ -1,5 +1,7 @@
 ## ToDo:
-* Alper: Week month filter test düzeltilecek 
+* PR açarken hep requirementları güncelleyelim.
+
+
 
 
 ## Deniz:

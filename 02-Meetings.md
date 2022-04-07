@@ -112,3 +112,4 @@
 * Sequence diagram updates are checked.
 
 # 19 - 11.04.22
+* 

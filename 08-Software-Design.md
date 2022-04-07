@@ -26,11 +26,11 @@
 ![CreateRecommendation](https://user-images.githubusercontent.com/67108859/162186298-b4c1e615-5054-4728-82fc-1f00966d5d2f.png)
 ![ConfirmRecommendation](https://user-images.githubusercontent.com/67108859/162186286-7aa43f2e-adc4-4128-b6f2-b3186a5e8474.png)
 ![DeleteRecommendation](https://user-images.githubusercontent.com/67108859/162186294-900464e8-22c6-4ba1-9b0a-954d39329baa.png)
-![AddLike](https://user-images.githubusercontent.com/67108859/162186302-8a42cdf3-d9ab-4845-b297-d8ef3bc75acc.png)
-![RemoveLike](https://user-images.githubusercontent.com/67108859/162186301-e342565e-5ec5-4987-946e-ebc60ee503a2.png)
-![AddMessage](https://user-images.githubusercontent.com/67108859/162186305-c1c24495-7298-43b2-bdca-e15a339ff97a.png)
-![EditMessage](https://user-images.githubusercontent.com/67108859/162186307-2e648a5e-545d-4f4c-9bcc-f7b8ee9e7100.png)
-![DeleteMessage](https://user-images.githubusercontent.com/67108859/162186310-fe509ae9-eabe-4c8b-83ca-08db745498dd.png)
+![AddLike](https://user-images.githubusercontent.com/67108859/162288156-55d3b030-d3c9-4878-a80e-c696eeefbc27.png)
+![RemoveLike](https://user-images.githubusercontent.com/67108859/162288143-a2793e09-d702-41d6-96df-3af7c053ef3d.png)
+![AddMessage](https://user-images.githubusercontent.com/67108859/162288158-ac136277-d4e8-440f-926a-c6a10798a272.png)
+![EditMessage](https://user-images.githubusercontent.com/67108859/162288163-393ecbde-b472-4ff9-a920-00adfe60efdf.png)
+![DeleteMessage](https://user-images.githubusercontent.com/67108859/162288169-a63d9ae6-d2d7-493f-b7ad-a7f56ccf6f09.png)
 
 # MockUp
 Register

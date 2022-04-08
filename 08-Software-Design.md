@@ -20,7 +20,11 @@
 ![ApplyEvent](https://i.ibb.co/jW4Ty9w/Apply-Event.png)
 ![FollowUser](https://i.ibb.co/bJ3vByZ/Follow.png)
 ![UnfollowUser](https://i.ibb.co/tqMt0J1/Unfollow.png)
-
+![AdminListService](https://user-images.githubusercontent.com/92436207/162529436-ca98bd5f-47a0-4d81-8b7e-42b1681ee524.png)
+![AdminListEvent](https://user-images.githubusercontent.com/92436207/162529539-9a852f24-30e2-4756-b2c2-a1363ee3b511.png)
+![AdminListUser](https://user-images.githubusercontent.com/92436207/162529716-318d6400-2129-45f4-b7aa-8a67c77bf26c.png)
+![AdminDeactivateService](https://user-images.githubusercontent.com/92436207/162529830-fe4113bf-0c88-477c-b9a6-b5e4358fea30.png)
+![AdminDeactivateUser](https://user-images.githubusercontent.com/92436207/162529969-4b917419-a3c1-4769-8f5b-ba1a0fe088fe.png)
 ![AddFeatured](https://user-images.githubusercontent.com/67108859/162186315-bcb59887-c8ed-45ad-be7c-0931ced54ca6.png)
 ![DeleteFeatured](https://user-images.githubusercontent.com/67108859/162186312-0beb0aab-5057-4de0-891a-a66e4ad83af8.png)
 ![CreateRecommendation](https://user-images.githubusercontent.com/67108859/162186298-b4c1e615-5054-4728-82fc-1f00966d5d2f.png)

@@ -20,7 +20,7 @@
 ![ApplyEvent](https://i.ibb.co/jW4Ty9w/Apply-Event.png)
 ![FollowUser](https://i.ibb.co/bJ3vByZ/Follow.png)
 ![UnfollowUser](https://i.ibb.co/tqMt0J1/Unfollow.png)
-![Admin_Sequence](https://user-images.githubusercontent.com/92436207/160398308-c3b2be7d-b5bc-4974-94a0-a9046d6359a2.png)
+
 ![AddFeatured](https://user-images.githubusercontent.com/67108859/162186315-bcb59887-c8ed-45ad-be7c-0931ced54ca6.png)
 ![DeleteFeatured](https://user-images.githubusercontent.com/67108859/162186312-0beb0aab-5057-4de0-891a-a66e4ad83af8.png)
 ![CreateRecommendation](https://user-images.githubusercontent.com/67108859/162186298-b4c1e615-5054-4728-82fc-1f00966d5d2f.png)

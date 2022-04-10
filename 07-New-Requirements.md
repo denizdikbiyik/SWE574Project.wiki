@@ -13,10 +13,12 @@
 1. The user with admin role shall be able to see the number of services delivered in a chosen period.
 1. The user with admin role shall be able to filter and monitor the services cancelled in a chosen period.
 1. The user with admin role shall be able to see the number of services cancelled in a chosen period.
+1. The user with admin role shall be able to filter services by location.
 1. The user with admin role shall be able to list the events created by the members in a chosen period.
 1. The user with admin role shall be able choose “last 7 days”, “last 30 days” and “all” to list the events as filtering criteria.
 1. The user with admin role shall be able pick two dates to list the events created between those days.
 1. The user with admin role shall be able sort the list of events according to service creation date and service delivery date.
+1. The user with admin role shall be able to filter events by location.
 1. The user with admin role shall be able to filter and monitor the members applied the events in a chosen period.
 1. The user with admin role shall be able to filter and monitor the highest rated users and services delivered in a chosen period via an admin dashboard.
 1. The user with admin role shall be able to monitor the user profiles and their activity history via an admin dashboard.

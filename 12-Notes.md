@@ -1,4 +1,11 @@
 ## ToDo:
+* API wikidata
+* write wikidata requirement
+
+
+
+
+## ToDo:
 * PR açarken hep requirementları güncelleyelim.
 * Gölge milestone tarihi ve test!!!
 * Demo demosu yapmaya devam edelim :)
@@ -108,3 +115,8 @@
 ----------------------------
 
 * Endnote: we love Suzan hoca :)
+
+-----------------------------------------------------------------------
+
+* About Wiki Data:
+

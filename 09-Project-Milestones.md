@@ -13,6 +13,7 @@
     - The Deployed Product with the new features below:
       - The Admin Dashboard (Part 2 - online users, featured event, deactivate user, complaint notification)
       - The Search Engine
+      - WikiData API connection
       - Like function
 * Milestone 3
   - Deadline: 21.05.2022

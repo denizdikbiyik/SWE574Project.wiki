@@ -1,6 +1,6 @@
 ## Logged Items
 * Operations:
-> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin, createservicecommunication, createeventcommunication, deleteservicecommunication, deleteeventcommunication
+> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin, createservicecommunication, createeventcommunication, deleteservicecommunication, deleteeventcommunication, like, unlike
 * Item types:
 > service, event, user
 * Affected item types:
@@ -67,3 +67,11 @@
 > log = operation="deleteservicecommunication", itemType="service", itemId=service.pk, userId=self.request.user
 * EventCommunicationDeleteView:
 > log = operation="deleteeventcommunication", itemType="event", itemId=event.pk, userId=self.request.user
+* ServiceLike:
+> log = operation="like", itemType="service", itemId=pk, userId=request.user
+* ServiceUnlike:
+> log = operation="unlike", itemType="service", itemId=pk, userId=request.user
+* EventLike:
+> log = operation="like", itemType="event", itemId=pk, userId=request.user
+* EventUnlike:
+> log = operation="unlike", itemType="event", itemId=pk, userId=request.user

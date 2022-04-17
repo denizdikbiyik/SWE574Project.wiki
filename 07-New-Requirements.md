@@ -93,6 +93,8 @@
 1. Accepted event takers admins shall be able to delete their communication messages posted under an event.
 1. Users with admin role shall be able to delete all communication messages.
 1. Communication messages shall show the name of the message sender, the time of the message and the message itself.
+1. Communication messages shall only be posted on active services.
+1. Communication messages shall only be posted on active events.
 1. Users shall be able to like the services.
 1. Users shall be able to like the events.
 1. Users shall be able to unlike the liked services.

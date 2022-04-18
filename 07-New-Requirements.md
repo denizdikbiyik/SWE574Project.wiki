@@ -174,6 +174,6 @@
 1. The user with admin role shall be able to see complaint details.
 
 ## Wikidata
-1. Users shall be to link a keyword in own service name to a “description?” retrieved from Wikidata when creating a service.
-1. Users shall be able to see the “description” linked to the services when searching services.
-1. User shall be able to search services with the “description” keyword.
+1. Users shall be to link a keyword in own service name to a wikidata label retrieved from Wikidata when creating a service.
+1. Users shall be able to see the wikidata label linked to the services when searching services.
+1. User shall be able to search services with the wikidata label keyword.

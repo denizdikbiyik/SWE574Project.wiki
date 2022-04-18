@@ -164,3 +164,11 @@
 1. Visitors shall be able to see the list of all events on the main page.
 1. Visitors shall not be able to go to details of the listed services.
 1. Visitors shall not be able to go to details of the listed events.
+
+## Complaint
+1. Users shall be able to complaint a user with a feedback.
+1. Users shall be able to edit a complaint created by themselves.
+1. Users shall be able to delete a complaint created by themselves.
+1. Users shall be able to see a complaint detail created by themselves.
+1. The user with admin role shall not be able to complaint a user.
+1. The user with admin role shall be able to see complaint details.

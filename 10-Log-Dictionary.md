@@ -75,3 +75,9 @@
 > log = operation="like", itemType="event", itemId=pk, userId=request.user
 * EventUnlike:
 > log = operation="unlike", itemType="event", itemId=pk, userId=request.user
+* ComplaintUser:
+> log = operation="createcomplaint", itemType="user", itemId=complainted.pk, userId=request.user
+* ComplaintUserEdit:
+> log = operation="editcomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user
+* ComplaintUserDelete:
+> log = operation="deletecomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user

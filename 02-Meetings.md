@@ -112,4 +112,11 @@
 * Sequence diagram updates are checked.
 
 # 19 - 11.04.22
+* The tasks are talked.
+* Wikidata implementation is discussed.
+
+# 20 - 14.04.22
+* Wikidata implementation is talked with coding session.
+
+# 21 - 18.04.22
 * 

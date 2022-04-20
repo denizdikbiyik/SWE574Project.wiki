@@ -81,4 +81,13 @@
 > log = operation="editcomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user
 * ComplaintUserDelete:
 > log = operation="deletecomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user
-> log = Log.objects.create(operation="deactivate", itemType="service", itemId=pk, userId=request.user)
+* DeactivateService:
+> log = operation="deactivate", itemType="service", itemId=pk, userId=request.user
+* DeactivateEvent:
+> log = operation="deactivate", itemType="event", itemId=pk, userId=request.user
+* DeactivateUser:
+> log = operation="deactivate", itemType="service", itemId=service.pk, userId=request.user
+> log = operation="deactivate", itemType="event", itemId=event.pk, userId=request.user
+> log = operation="deactivate", itemType="user", itemId=pk, userId=request.user
+* ActivateUser:
+> log = operation="deactivate", itemType="user", itemId=pk, userId=request.user

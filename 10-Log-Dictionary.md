@@ -1,6 +1,6 @@
 ## Logged Items
 * Operations:
-> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin, createservicecommunication, createeventcommunication, deleteservicecommunication, deleteeventcommunication, like, unlike, createcomplaint, editcomplaint, deletecomplaint
+> createservice, editservice, deleteservice, createserviceapplication, editserviceapplication, deleteserviceapplication, confirmtaken, confirmgiven, earncredit, spentcredit, createevent, editevent, deleteevent, createeventapplication, deleteeventapplication, editprofile, follow, unfollow, removemyfollower, createrating, editrating, deleterating, addadmin, removeadmin, createservicecommunication, createeventcommunication, deleteservicecommunication, deleteeventcommunication, like, unlike, createcomplaint, editcomplaint, deletecomplaint, deactivate, activate
 * Item types:
 > service, event, user
 * Affected item types:
@@ -81,3 +81,4 @@
 > log = operation="editcomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user
 * ComplaintUserDelete:
 > log = operation="deletecomplaint", itemType="user", itemId=complaint.complainted.pk, userId=request.user
+> log = Log.objects.create(operation="deactivate", itemType="service", itemId=pk, userId=request.user)

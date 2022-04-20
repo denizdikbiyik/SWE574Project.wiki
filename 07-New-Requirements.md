@@ -128,7 +128,9 @@
 1. Users shall be able to get notification when a comment is added to the service they applied.
 1. Users shall be able to get notification when a comment is added to their own event.
 1. Users shall be able to get notification when a comment is added to the event they applied.
-1. The user with admin role shall be able to get notification when a complaint is made.
+1. The user with admin role shall be able to get notification when a complaint is created.
+1. The user with admin role shall be able to get notification when a complaint is edited.
+1. The user with admin role shall be able to get notification when a complaint is deleted.
 
 ## Followed Page (w3c activity stream)
 1. Users shall be able to see a feed that shows the activities of the users they follow.

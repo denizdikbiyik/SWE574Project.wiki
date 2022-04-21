@@ -177,12 +177,29 @@
 
 ## Deactivation
 1. The user with admin role shall be able to deactivate a service.
+1. The user with admin role shall not be able to deactivate a service if date is passed.
 1. The user with admin role shall be able to deactivate an event.
 1. The user with admin role shall be able to deactivate user.
 1. The user with admin role shall be able to activate user.
-1. Users shall not be able to see deactiveted services.
+1. The user with admin role shall not be able to make any deactivated user admin.
+1. The user with admin role shall not be able to remove any deactivated user from admins.
+1. The user with admin role shall not be able to activate any deactivated service.
+1. The user with admin role shall not be able to activate any deactivated event.
+1. Users shall not be able to see deactivated services.
 1. Users shall not be able to see deactivated events.
 1. Users shall earn reserved credits back when their applied service is deactivated.
+1. Users shall not be able to follow deactivated users.
+1. Users shall be able to unfollow deactivated users.
+1. Users shall not be able to complaint for deactivated users.
+1. Users shall not be able to edit deactivated events.
+1. Users shall not be able to delete deactivated events.
+1. Users shall not be able to like deactivated events.
+1. Users shall not be able to unlike deactivated events.
+1. Users shall not be able to apply deactivated events.
+1. Users shall not be able to communicate under deactivated events.
+1. System shall deactivate services of a deactivated user.
+1. System shall deactivate events of a deactivated user.
+1. System shall deactivate applications of a deactivated user.
 
 ## Wikidata
 1. Users shall be to link a keyword in own service name to a wikidata label retrieved from Wikidata when creating a service.

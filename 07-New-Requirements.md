@@ -192,11 +192,20 @@
 1. Users shall not be able to follow deactivated users.
 1. Users shall be able to unfollow deactivated users.
 1. Users shall not be able to complaint for deactivated users.
+1. Users shall not be able to edit deactivated services.
+1. Users shall not be able to delete deactivated services.
+1. Users shall not be able to like deactivated services.
+1. Users shall not be able to unlike deactivated services.
+1. Users shall not be able to apply for deactivated services.
+1. Users shall not be able to cancel application for deactivated services.
+1. Users shall not be able to reject any application for deactivated services.
+1. Users shall not be able to communicate under deactivated services.
 1. Users shall not be able to edit deactivated events.
 1. Users shall not be able to delete deactivated events.
 1. Users shall not be able to like deactivated events.
 1. Users shall not be able to unlike deactivated events.
-1. Users shall not be able to apply deactivated events.
+1. Users shall not be able to apply for deactivated events.
+1. Users shall not be able to cancel application for deactivated events.
 1. Users shall not be able to communicate under deactivated events.
 1. System shall deactivate services of a deactivated user.
 1. System shall deactivate events of a deactivated user.

@@ -25,10 +25,6 @@
 1. The user with admin role shall be able to monitor the new registrations and their number for a chosen period via an admin dashboard.
 1. The user with admin role shall be able to monitor the online members and their number via an admin dashboard.
 1. The user with admin role shall be able to see the complaints of abuse and misconduct reported by the members on the dashboard.
-1. The user with admin role shall be able to flag any user as inactive.
-1. The user with admin role shall be able to flag any service as inactive.
-1. The user with admin role shall be able to flag any application as inactive.
-1. The user with admin role shall be able to flag any event as inactive.
 1. The user with admin role shall be to choose a service to showcase as a “featured service” from the available services via an admin dashboard.
 1. The user with admin role shall be able to display the “featured service” to all users on the main page.
 1. The users shall be able to see featured services for a duration of one week.
@@ -128,6 +124,10 @@
 1. Users shall be able to get notification when a comment is added to the service they applied.
 1. Users shall be able to get notification when a comment is added to their own event.
 1. Users shall be able to get notification when a comment is added to the event they applied.
+1. Users shall be able to get notification when their service is deactivated.
+1. Users shall be able to get notification when their event is deactivated.
+1. Users shall be able to get notification when their application is deactivated.
+1. Users shall be able to get notification when their profile is deactivated.
 1. The user with admin role shall be able to get notification when a complaint is created.
 1. The user with admin role shall be able to get notification when a complaint is edited.
 1. The user with admin role shall be able to get notification when a complaint is deleted.
@@ -174,6 +174,15 @@
 1. Users shall be able to see a complaint detail created by themselves.
 1. The user with admin role shall not be able to complaint a user.
 1. The user with admin role shall be able to see complaint details.
+
+## Deactivation
+1. The user with admin role shall be able to deactivate a service.
+1. The user with admin role shall be able to deactivate an event.
+1. The user with admin role shall be able to deactivate user.
+1. The user with admin role shall be able to activate user.
+1. Users shall not be able to see deactiveted services.
+1. Users shall not be able to see deactivated events.
+1. Users shall earn reserved credits back when their applied service is deactivated.
 
 ## Wikidata
 1. Users shall be to link a keyword in own service name to a wikidata label retrieved from Wikidata when creating a service.

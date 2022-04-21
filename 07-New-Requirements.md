@@ -184,10 +184,13 @@
 1. The user with admin role shall be able to activate user.
 1. The user with admin role shall not be able to make any deactivated user admin.
 1. The user with admin role shall not be able to remove any deactivated user from admins.
+1. The user with admin role shall be able to deactivate applications.
 1. The user with admin role shall not be able to activate any deactivated service.
 1. The user with admin role shall not be able to activate any deactivated event.
+1. The user with admin role shall not be able to activate any deactivated application.
 1. Users shall not be able to see deactivated services.
 1. Users shall not be able to see deactivated events.
+1. Users shall not be able to see deactivated applications.
 1. Users shall earn reserved credits back when their applied service is deactivated.
 1. Users shall not be able to follow deactivated users.
 1. Users shall be able to unfollow deactivated users.

@@ -179,6 +179,7 @@
 1. The user with admin role shall be able to deactivate a service.
 1. The user with admin role shall not be able to deactivate a service if date is passed.
 1. The user with admin role shall be able to deactivate an event.
+1. The user with admin role shall not be able to deactivate an event if date is passed.
 1. The user with admin role shall be able to deactivate user.
 1. The user with admin role shall be able to activate user.
 1. The user with admin role shall not be able to make any deactivated user admin.

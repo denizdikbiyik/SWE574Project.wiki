@@ -1,11 +1,4 @@
 ## ToDo:
-* API wikidata
-* write wikidata requirement
-
-
-
-
-## ToDo:
 * PR açarken hep requirementları güncelleyelim.
 * Gölge milestone tarihi ve test!!!
 * Demo demosu yapmaya devam edelim :)
@@ -14,7 +7,6 @@
 
 
 ## Deniz:
-* muhammed test notlarını atacak
 * meeting note güncelle
 * wikide notes sayfasını silmeyi unutma
 
@@ -52,11 +44,6 @@
 
 ----------------------------
 
-* (Deniz) - butonlar aynı hizada olsun
-* Communication delete buton çok büyük - belki tikle ve delete
-
-----------------------------
-
 * (Alper)
 * Pagination olacak dedik, her sayfada 10 item
 
@@ -80,32 +67,8 @@
 
 ----------------------------
 
-* (Alper Emre Sultan)
-* Tarihi geçmişleri gösterme gibi search ekle
-
-----------------------------
-
 * (Alper Emre Sultan) > keyword ve location search
 * Adminde search detay olacak
-
-----------------------------
-
-* (API bu bağlanacak)
-* Tag ile Wikidata bağlanacak
-* Tags did not exist before - yeni type service için - önceden yapılmamış gelirse
-
-----------------------------
-
-* Milestone 1 için:
-* Requirements - design - scenario gibe şeyleri 
-* Email ve slack
-* Sunday Saturday
-
-
-----------------------------
-
-
-* Sequence güncellenecek (Alper + Emre)
 
 ----------------------------
 
@@ -115,8 +78,3 @@
 ----------------------------
 
 * Endnote: we love Suzan hoca :)
-
------------------------------------------------------------------------
-
-* About Wiki Data:
-

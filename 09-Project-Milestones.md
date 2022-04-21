@@ -8,7 +8,7 @@
       - The Admin Dashboard (Part 1 - service, application, event)
       - A communication channel for users linked to a specific user activity
 * Milestone 2
-  - Deadline: 23.04.2022
+  - Deadline: 26.04.2022
   - Deliverables:
     - The Deployed Product with the new features below:
       - The Admin Dashboard (Part 2 - online users, featured event, deactivate user, complaint notification)

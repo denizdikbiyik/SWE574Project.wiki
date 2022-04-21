@@ -119,4 +119,10 @@
 * Wikidata implementation is talked with coding session.
 
 # 21 - 18.04.22
-* 
+* We talked about search algorithm.
+* We talked about wikidata implementation.
+
+# 22 - 21.04.22
+* We talked about tasks completed and waiting.
+* We decided about deployment time.
+* We analyzed search algorithm.

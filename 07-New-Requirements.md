@@ -221,6 +221,13 @@
 1. System shall deactivate events of a deactivated user.
 1. System shall deactivate applications of a deactivated user.
 
+## Follow
+1. Users shall be to follow a user.
+1. Users shall be to unfollow a user.
+1. Users shall be to remove own followers.
+1. Users shall be to list a profile's followers.
+1. Users shall be to list a profile's followings.
+
 ## Wikidata
 1. Users shall be to link a keyword in own service name to a wikidata label retrieved from Wikidata when creating a service.
 1. Users shall be able to see the wikidata label linked to the services when searching services.

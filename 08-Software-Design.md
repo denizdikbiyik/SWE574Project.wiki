@@ -1,8 +1,8 @@
 # Use Case Diagram
-![UseCaseDiagram](https://i.ibb.co/V30zgLF/Use-Case-Diagram2.png)
+![UseCaseDiagram](https://i.ibb.co/YdmkfxL/Use-Case-Diagram3.png)
 
 # Class Diagram
-![ClassDiagram](https://i.ibb.co/JR0hNkh/Class-Diagram2.png)
+![ClassDiagram](https://i.ibb.co/Qp7CcvR/Class-Diagram3.png)
 
 # Sequence Diagrams
 ![CreateService](https://i.ibb.co/RYzPRw6/Create-Service.png)
@@ -35,6 +35,7 @@
 ![Delete Recommendation](https://user-images.githubusercontent.com/67108859/162609377-3fb1b592-f9f5-4638-9fa5-0792c1eb8730.png)
 ![Edit Message](https://user-images.githubusercontent.com/67108859/162609378-a8a8a8d2-6724-490f-91b8-5664ee95b5f9.png)
 ![Remove Like](https://user-images.githubusercontent.com/67108859/162609379-8c035535-1280-4173-a586-d9c1c2293434.png)
+![Complaint](https://i.ibb.co/t2nGPPr/Sequence-Diagrams-Complaint.png)
 
 # MockUp
 Register

@@ -92,7 +92,7 @@
 
 > log = operation="deactivate", itemType="user", itemId=pk, userId=request.user
 * ActivateUser:
-> log = operation="deactivate", itemType="user", itemId=pk, userId=request.user
+> log = operation="activate", itemType="user", itemId=pk, userId=request.user
 * DeactivateServiceApplication:
 > log = operation="deactivateserviceapplication", itemType="service", itemId=theserviceApplication.service.pk, userId=request.user
 * DeactivateEventApplication:

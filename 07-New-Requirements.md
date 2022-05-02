@@ -233,8 +233,12 @@
 1. Users shall be able to see the wikidata label linked to the services when searching services.
 1. User shall be able to search services with the wikidata label keyword.
 
-## Service-Event Creation
+## Service-Event Creation
 1. Users shall be able to search location by keyword to find on map while creating a service.
 1. Users shall be able to search location by keyword to find on map while editing a service.
 1. Users shall be able to search location by keyword to find on map while creating an event.
 1. Users shall be able to search location by keyword to find on map while editing an event.
+
+## Service-Event Sort
+1. Users shall be able to sort services according to name, creation date and delivery date.
+1. Users shall be able to sort events according to name, creation date and delivery date.

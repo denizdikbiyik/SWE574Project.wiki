@@ -142,15 +142,23 @@
 ## Followed Page (w3c activity stream)
 1. Users shall be able to see a feed that shows the activities of the users they follow.
 1. Users shall be able to see the services created by the users they are followed.
+1. Users shall be able to see the services edited by the users they are followed.
+1. Users shall be able to see the services deleted by the users they are followed.
 1. Users shall be able to see the services applied by the users they are followed.
+1. Users shall be able to see the services application canceled by the users they are followed.
 1. Users shall be able to see the services taken by the users they are followed.
-1. Users shall be able to see the services updated by the users they are followed.
-1. Users shall be able to see the comments of the services by the users they are followed.
+1. Users shall be able to see the services given by the users they are followed.
+1. Users shall be able to see the likes of the services by the users they are followed.
+1. Users shall be able to see the unlikes of the services by the users they are followed.
 1. Users shall be able to see the events created by the users they are followed.
+1. Users shall be able to see the events edited by the users they are followed.
+1. Users shall be able to see the events deleted by the users they are followed.
 1. Users shall be able to see the events applied by the users they are followed.
-1. Users shall be able to see the events taken by the users they are followed.
-1. Users shall be able to see the events updated by the users they are followed.
-1. Users shall be able to see the comments of the events by the users they are followed.
+1. Users shall be able to see the events application canceled by the users they are followed.
+1. Users shall be able to see the likes of the events by the users they are followed.
+1. Users shall be able to see the unlikes of the events by the users they are followed.
+1. Users shall be able to see the follows by the users they are followed.
+1. Users shall be able to see the unfollows by the users they are followed.
 1. Users shall be able to see the feed in the order of activity creation time from newest to the oldest.
 
 ## Roles

@@ -61,6 +61,11 @@
 1. Users shall not be able to get rich more if their service is taken more.
 1. Users shall not be able to get poor more if their service is not taken.
 
+## Search Log
+1. Users shall be able to see all search logs with the number of results found.
+1. Users shall be able to see searches with 0 results to decide a type of service creation.
+1. Users shall be able to see service search word cloud to have a look which type of services are looked for in the community.
+
 ## History
 1. Users shall be able to see history of their created services.
 1. Users shall be able to see history of their applied services.

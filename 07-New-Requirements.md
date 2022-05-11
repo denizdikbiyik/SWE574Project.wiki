@@ -128,6 +128,7 @@
 1. Users shall be able to get notification when their event application is accepted.
 1. Users shall be able to get notification when an event they applied is edited.
 1. Users shall be able to get notification when an event they applied is deleted.
+1. Users shall be able to get notification when a notification created by them is solved.
 1. Users shall see unread messages on the navigation if they have unread notifications.
 1. Users shall be able to make notifications read when they open the notification.
 1. Users shall not be able to open the notification for deleted object.
@@ -192,8 +193,14 @@
 1. Users shall be able to edit a complaint created by themselves.
 1. Users shall be able to delete a complaint created by themselves.
 1. Users shall be able to see a complaint detail created by themselves.
+1. Users shall be able to see complaints they created for a profile.
 1. The user with admin role shall not be able to complaint a user.
 1. The user with admin role shall be able to see complaint details.
+1. The user with admin role shall be able to solve a complaint.
+1. The user with admin role shall be able to see the notification about a complaint until solving it.
+1. The user with admin role shall be able to see all complaints.
+1. The user with admin role shall be able to see a profile's complaints.
+1. The user with admin role shall be able to see a created complaints by a profile.
 
 ## Deactivation
 1. The user with admin role shall be able to deactivate a service.

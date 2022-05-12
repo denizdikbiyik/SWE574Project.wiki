@@ -1,8 +1,8 @@
 # Use Case Diagram
-![UseCaseDiagram](https://i.ibb.co/fxkBR86/Use-Case-Diagram4.png)
+![UseCaseDiagram](https://i.ibb.co/TMwZrJM/Use-Case-Diagram5.png)
 
 # Class Diagram
-![ClassDiagram](https://i.ibb.co/Qp7CcvR/Class-Diagram3.png)
+![ClassDiagram](https://i.ibb.co/Fx2VkBs/Class-Diagram4.png)
 
 # Sequence Diagrams
 ![CreateService](https://i.ibb.co/RYzPRw6/Create-Service.png)

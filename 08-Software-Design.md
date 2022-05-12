@@ -36,6 +36,8 @@
 ![Edit Message](https://user-images.githubusercontent.com/67108859/162609378-a8a8a8d2-6724-490f-91b8-5664ee95b5f9.png)
 ![Remove Like](https://user-images.githubusercontent.com/67108859/162609379-8c035535-1280-4173-a586-d9c1c2293434.png)
 ![Complaint](https://i.ibb.co/t2nGPPr/Sequence-Diagrams-Complaint.png)
+![Complaint Solving](https://i.ibb.co/GRPKVpC/Sequence-Diagrams-Complaint-Solution.png)
+![Search Logs](https://i.ibb.co/p3T7d6P/Sequence-Diagrams-Search-Log.png)
 
 # MockUp
 Register

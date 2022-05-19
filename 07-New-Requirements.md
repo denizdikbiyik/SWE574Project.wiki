@@ -40,7 +40,7 @@
 1. Users shall be able to get recommendations according to their applied services.
 1. Users shall be able to get recommendations according to their followed friends' activities if they are new comers.
 1. Users shall be able to get recommendations according to their recommendation rating.
-1. Users shall be able to get recommendations according to their profile information if they are new comers.
+1. Users shall be able to get recommendations according to their profile interests.
 1. Users shall be able to rate their recommendations.
 
 ## Effective Search

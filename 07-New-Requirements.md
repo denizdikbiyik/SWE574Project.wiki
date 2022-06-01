@@ -273,5 +273,5 @@
 1. Users shall be able to search location by keyword to find on map while editing an event.
 
 ## Service-Event Sort
-1. 1. Users shall be able to sort services according to creation date, rating, name and delivery date.
+1. Users shall be able to sort services according to creation date, rating, name and delivery date.
 1. Users shall be able to sort events according to name, creation date and delivery date.

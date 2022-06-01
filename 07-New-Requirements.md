@@ -1,26 +1,26 @@
 ## Admin Dashboard
-1. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
-1. The user with admin role shall be able to list the services created by the members in a chosen period.
-1. The user with admin role shall be able choose “last 7 days”, “last 30 days” and “all” to list the services as filtering criteria.
 1. The user with admin role shall be able pick two dates to list the services created between those days.
-1. The user with admin role shall be able sort the list of services according to service creation date and service delivery date.
+1. The user with the admin role shall be able to sort the list of services according to service creation date, service delivery date and service name.
 1. The user with admin role shall be able to see the details of the services which include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.
 1. The user with admin role shall be able to see the number of the services created by the members in a chosen period.
 1. The user with admin role shall be able to see the status of the services created by the members in a chosen period.
-1. The user with admin role shall be able to filter and monitor the applications created for the services available in the system in a chosen period.
-1. The user with admin role shall be able to see the number of applications created by the members in a chosen period.
+1. The user with admin role shall be able to filter and monitor the applications made for the services available in the system in a chosen period.
+1. The user with admin role shall be able to see the number of applications made for a service by the members in a chosen period.
 1. The user with admin role shall be able to filter and monitor the services delivered in a chosen period.
 1. The user with admin role shall be able to see the number of services delivered in a chosen period.
-1. The user with admin role shall be able to filter and monitor the services cancelled in a chosen period.
-1. The user with admin role shall be able to see the number of services cancelled in a chosen period.
-1. The user with admin role shall be able to filter services by location.
+1. The user with admin role shall be able to filter and monitor the services deleted in a chosen period.
+1. The user with admin role shall be able to see the number of services deleted in a chosen period.
+1. The user with the admin role shall be able to filter the services according to their status. The status of the service shows if the service is open for application, if the delivery of the service is confirmed by the service creator and the service taker, if the service is deleted, or if the service is deactivated.
+1. The user with the admin role shall be able to make a service query with a search term.
+1. The user with the admin role shall be able to make a service query with a location name.
 1. The user with admin role shall be able to list the events created by the members in a chosen period.
-1. The user with admin role shall be able choose “last 7 days”, “last 30 days” and “all” to list the events as filtering criteria.
+1. The user with admin role shall be able choose “last 7 days”, “last 30 days”, “last 365 days” and “all” to list the events as filtering criteria.
 1. The user with admin role shall be able pick two dates to list the events created between those days.
-1. The user with admin role shall be able sort the list of events according to service creation date and service delivery date.
-1. The user with admin role shall be able to filter events by location.
+1. The user with admin role shall be able sort the list of events according to service creation date, service delivery date and service date.
+1. The user with the admin role shall be able to filter the events according to their status. The status of an event shows if the event is open for application, if the event is deleted, or if the event is deactivated.
+1. The user with the admin role shall be able to make an event query with a search term.
+1. The user with the admin role shall be able to make an event query with a location name.
 1. The user with admin role shall be able to filter and monitor the members applied the events in a chosen period.
-1. The user with admin role shall be able to filter and monitor the highest rated users and services delivered in a chosen period via an admin dashboard.
 1. The user with admin role shall be able to monitor the user profiles and their activity history via an admin dashboard.
 1. The user with admin role shall be able to monitor the new registrations and their number for a chosen period via an admin dashboard.
 1. The user with admin role shall be able to monitor the online members and their number via an admin dashboard.

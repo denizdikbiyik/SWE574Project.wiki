@@ -1,4 +1,7 @@
 ## Admin Dashboard
+1. The user with admin role shall be able to monitor the past activities of the members in the system for a chosen period via an admin dashboard.
+1. The user with admin role shall be able to list the services created by the members in a chosen period.
+1. The user with admin role shall be able choose “last 7 days”, “last 30 days”, “last 365 days” and “all” to list the services as filtering criteria.
 1. The user with admin role shall be able pick two dates to list the services created between those days.
 1. The user with the admin role shall be able to sort the list of services according to service creation date, service delivery date and service name.
 1. The user with admin role shall be able to see the details of the services which include all the information provided by the creator of the service, the editing history of the service and the number of applications for the service.

@@ -126,3 +126,60 @@
 * We talked about tasks completed and waiting.
 * We decided about deployment time.
 * We analyzed search algorithm.
+
+# 23 - 25.04.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 24 - 28.04.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 25 - 02.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 26 - 05.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 27 - 09.05.22
+* Upcoming tasks are discussed.
+* Customer presentation 2 is done.
+
+# 28 - 12.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 29 - 16.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 30 - 19.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 31 - 23.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 32 - 26.05.22
+* Upcoming tasks are discussed.
+* Group is divided into groups to do code review.
+
+# 33 - 27.05.22
+* Project bugs are solved after deployment.
+
+# 34 - 29.05.22
+* Project final presentation is discussed.
+* Scenarios are implemented for rehearsal. 
+
+# 35 - 30.05.22
+* Final presentation is done.
+
+# 36 - 31.05.22
+* Final presentation results are analyzed.
+* Final report tasks are divided.
+
+# 37 - 01.06.22
+* Final report is started to be combined.

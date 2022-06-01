@@ -60,4 +60,34 @@
 * He realizes his mistake and waits until the admin removes deactivation.
 
 ### Deniz & Muhammed & Sultan
-* 
+* Deniz is an experienced user.
+* She created many Ukulele services before.
+* Deniz got many likes and many rates all as 5.
+* Muhammed searches Music category services and sees Deniz is at the top.
+* Muhammed is also admin.
+* As an admin, Muhammed checks the online users and Deniz is online.
+* He checks the operation chart, 7 day charts and 1 year charts. He wants to increase operations in the system.
+* First of all, Muhammed checks if there is any dangerous thing in Community and writes injection word to search services.
+* He opens the service and sees it is not an innocent service. He deactivates the services.
+* He opens the service dashboard again and sorts services by delivery date and filters open. Open next pages.
+* He selects no application services to make featured (featured services/events stay 1 day).
+* Deniz's Taus (has a wiki description too) service has no application.
+* Muhammed opens that service and see logs.
+* Muhammed goes to service page and makes it featured.
+* Muhammed also goes to events dashboard and sorts by event date which are also open.
+* Muhammed makes 2 events featured, but cannot make 1 more event featured because there is limit 2.
+* By the way, Deniz is online and gets notification that her service is made featured.
+* Now, Deniz's service is at the top on the main page and Sultan applies for this taus service.
+* Deniz likes this thing and follows Sultan. Sultan is interested in archeology and history. (hover on interests to see detail)
+* Deniz opens timeline and sees activities there.
+* Deniz clicks on the events that Sultan created.
+* Deniz sees 1 wiki she is interested in and adds it on profile. After adding, she hovers on profile.
+* Deniz creates request from Sultan.
+* Sultan sees that Deniz created request from her.
+* Sultan tries to remember Deniz and think that she applied for service.
+* Sultan opens applied services page and sees Deniz there.
+* Sultan creates the service that Deniz requested.
+* Sultan adds related wiki.
+* Sultan searches for city to add location.
+* After all details Sultan submits.
+* She wants to edit after creation. She edits two times and for the third time she cannot.

@@ -61,7 +61,6 @@
 1. Users shall be able to search services by determining the range according to the location they choose.
 1. Users shall be able to search services by delivery time.
 1. Users shall be able to search services by any word on the name, description and wiki description of the service.
-1. Users shall be able to sort services according to creation date, rating, name and delivery date.
 1. Users shall be able to search events by location on their profile.
 1. Users shall be able to search events according to the location they choose.
 1. Users shall be able to make an event query by entering a location name and by picking a location from the map.
@@ -274,5 +273,5 @@
 1. Users shall be able to search location by keyword to find on map while editing an event.
 
 ## Service-Event Sort
-1. Users shall be able to sort services according to name, creation date and delivery date.
+1. 1. Users shall be able to sort services according to creation date, rating, name and delivery date.
 1. Users shall be able to sort events according to name, creation date and delivery date.

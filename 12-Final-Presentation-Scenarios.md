@@ -25,7 +25,39 @@
 * She adds some other interests in her profile which are "dance" and "cha cha". Then, she sees many other recommendations about dance. 
 
 ### Chris & Sezen & Muhammed
-* 
+* Chris is an expat in living in Turkey.
+* Chris is a software developer.
+* Chris is a yoga instructor, as well.
+* He's an expert at Hatha branch of Yoga and meditation.
+* He has guided a meditation through the system before.
+* He also wants to give yoga lessons in his free time.
+* He decides to create a service. He checks the hint page too. (saate dikkat)
+* While creating the service he realizes the Wiki page.
+* For the service name he writes Hatha.
+* He gets the Wiki description for Hatha.
+* It's a sunny Spring day.
+* Sezen goes to Emirgan from Gebze for having a tea.
+* She thinks it's a great idea to do Yoga in Emirgan.
+* She checks the application.
+* She searches the services with the location Emirgan keyword Yoga.
+* Although, Chris did not mention the word Yoga in service name and service description, Sezen finds the service from Wiki description
+* She finds out that one it's only hour left to the service time.
+* Anyway she applies for the service.
+* She also realizes that she can search for services close to her home in Gebze. (When she searches with home address and with the keyword pilates she founds one service.)
+* Chris approves the application.
+* Sezen sees the notification and communicates with Chris and asks if it's possible to change the service time.
+* Chris replies and says that they can meet for the lesson 2 hours later.
+* He tries to change the delivery time but he can't, however through communication they can agree on a new time.
+* Sezen agrees, drinks her tea and waits for the yoga time.
+* However, when the time comes Chris does not show up.
+* Sezen waits for 30 minutes and sends a message about the issue.
+* No reply from Chris.
+* Sezen gets angry and makes a complaint about Chris.
+* The admin sees the complaint next day.
+* The admin finds out that Chris has another complaint for the same issue.
+* The admin decides to deactivate Chris and then solves the complaint.
+* The other day Chris tries to create another service but he CAN'T.
+* He realizes his mistake and waits until the admin removes deactivation.
 
 ### Deniz & Muhammed & Sultan
 * 

@@ -41,9 +41,16 @@
 1. Users shall be able to get recommendations according to their followed friends' activities if they are new comers.
 1. Users shall be able to get recommendations according to their recommendation rating.
 1. Users shall be able to get recommendations according to their profile interests.
-1. Users shall be able to rate their recommendations.
+1. Users shall be able to give feedback to recommendations shown to them.
+1. Users shall be able to get recommendations according to their likes.
+1.Recommendations content shall adapt to user feedback to recommendation, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
+1.Recommendations display priority shall adapt to user feedback to recommendation, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
+1.User shall not see a recommendation if the user has given a negative feedback to it.
 
 ## Effective Search
+1. Users shall be able to see service search results with equal representation of the community service makers.
+1. Users shall be able to see relevant service search results for themselves.
+1. Users shall be able to see service search results relevancy of which is calculated based on rating of the service, the number of common interests with service creator, subscription date of the service creator and whether the service creator is being followed by searcher.
 1. Users shall be able to search services according to tags.
 1. Users shall be able to search services by location on their profile.
 1. Users shall be able to search services according to the location they choose.
@@ -182,6 +189,7 @@
 1. Users shall be able to see the list of all events on the main page.
 1. Users shall be able to go to details of the listed services.
 1. Users shall be able to go to details of the listed events.
+1. Users shall be able to see recommended services on the main page.
 1. Visitors shall be able to see featured services on main page.
 1. Visitors shall be able to see the list of all services on the main page.
 1. Visitors shall be able to see the list of all events on the main page.

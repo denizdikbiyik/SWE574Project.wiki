@@ -253,16 +253,19 @@
 1. System shall deactivate applications of a deactivated user.
 
 ## Follow
-1. Users shall be to follow a user.
-1. Users shall be to unfollow a user.
-1. Users shall be to remove own followers.
-1. Users shall be to list a profile's followers.
-1. Users shall be to list a profile's followings.
+1. Users shall be able to follow a user.
+1. Users shall be able to unfollow a user.
+1. Users shall be able to remove own followers.
+1. Users shall be able to list a profile's followers.
+1. Users shall be able to list a profile's followings.
 
 ## Wikidata
-1. Users shall be to link a keyword in own service name to a wikidata label retrieved from Wikidata when creating a service.
-1. Users shall be able to see the wikidata label linked to the services when searching services.
-1. User shall be able to search services with the wikidata label keyword.
+1. Users shall be able to link a keyword related to the service to be created to a description retrieved from Wikidata when creating a service.
+1. Users shall be able to see the wikidata description linked to the services when searching services.
+1. Users shall be able to search services with any keyword in the  wikidata description.
+1. Users shall be able to link a keyword related to the event to be created to a description retrieved from Wikidata when creating an event.
+1. Users shall be able to see the wikidata description linked to the events when searching events.
+1. Users shall be able to search events with any keyword in the  wikidata description.
 
 ## Service-Event Creation
 1. Users shall be able to search location by keyword to find on map while creating a service.

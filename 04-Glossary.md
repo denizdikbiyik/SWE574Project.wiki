@@ -11,7 +11,7 @@
 * **Rating**: Points from 1 to 5 assigned by the service receiver to the service provider that indicates the satisfaction level of the service receiver with regards to the service taken and the service provider.
 * **Recommendation**: A specific service picked for specific users based on user interests.
 * **Request**: A tag request for a service from a specific user or none.
-* **Service**: An online or a physical help performed by a member and taken with credits for a specific duration that satisfies the needs of other members 
+* **Service**: An online or a physical help performed by a member and taken with credits for a specific duration that satisfies the needs of other members. 
 * **System**: The web application as the final product.
 * **Timeline**: Page that shows the activities of followed users.
 * **Unread**: Notification count of the user that are sent by the system.

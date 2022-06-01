@@ -54,20 +54,20 @@
 1. Users shall be able to see service search results with equal representation of the community service makers.
 1. Users shall be able to see relevant service search results for themselves.
 1. Users shall be able to see service search results relevancy of which is calculated based on rating of the service, the number of common interests with service creator, subscription date of the service creator and whether the service creator is being followed by searcher.
-1. Users shall be able to search services according to tags.
+1. Users shall be able to search services according to categories.
 1. Users shall be able to search services by location on their profile.
-1. Users shall be able to search services according to the location they choose.
+1. Users shall be able to make a service query by entering a location name and by picking a location from the map.
 1. Users shall be able to search services by determining the distance according to the location on their profile.
-1. Users shall be able to search services by determining the distance according to the location they choose.
+1. Users shall be able to search services by determining the range according to the location they choose.
 1. Users shall be able to search services by delivery time.
-1. Users shall be able to search services by any word on the name and description.
-1. Users shall be able to search events according to tags.
+1. Users shall be able to search services by any word on the name, description and wiki description of the service.
+1. Users shall be able to sort services according to creation date, rating, name and delivery date.
 1. Users shall be able to search events by location on their profile.
 1. Users shall be able to search events according to the location they choose.
-1. Users shall be able to search events by determining the distance according to the location on their profile.
-1. Users shall be able to search events by determining the distance according to the location they choose.
+1. Users shall be able to make an event query by entering a location name and by picking a location from the map.
+1. Users shall be able to search events by determining the range according to the location they choose.
 1. Users shall be able to search events by delivery time.
-1. Users shall be able to search events by any word on the name and description.
+1. Users shall be able to make an event query with a search term on the name, description and wiki description of the event.
 1. Users shall not be able to get rich more if their service is taken more.
 1. Users shall not be able to get poor more if their service is not taken.
 

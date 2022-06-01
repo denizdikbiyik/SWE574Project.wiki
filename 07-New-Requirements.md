@@ -43,9 +43,9 @@
 1. Users shall be able to get recommendations according to their profile interests.
 1. Users shall be able to give feedback to recommendations shown to them.
 1. Users shall be able to get recommendations according to their likes.
-1.Recommendations content shall adapt to user feedback to recommendation, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
-1.Recommendations display priority shall adapt to user feedback to recommendation, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
-1.User shall not see a recommendation if the user has given a negative feedback to it.
+1. Users shall be able to see recommendations, content of which adapts to user feedback to recommendation, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
+1. Users shall be able to see recommendations, priority of which adapts to user feedback to recommendations, user applied services, followed people’s interests if the user is a newcomer, fields of interests of the user, user’s likes.
+1. Users shall not be able to see a recommendation if the user has given a negative feedback to it.
 
 ## Effective Search
 1. Users shall be able to see service search results with equal representation of the community service makers.

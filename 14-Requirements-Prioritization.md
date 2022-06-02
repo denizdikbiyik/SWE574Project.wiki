@@ -1,6 +1,6 @@
 <google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
-  | Work Packages | Depends on | Milestone1 | Alper | Muhammet | Emre | Sultan | Average | Milestones
+  | Work Packages | Depends on | Milestone1 | Alper | Muhammed | Emre | Sultan | Average | Milestones
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 1 | Admin1 | 12 | x | 2 | 2 | 9 | 2 | 3,8 | 1
 2 | Admin2 | 12 |   | 3 | 3 | 10 | 3 | 4,8 | 2

@@ -33,3 +33,19 @@ After dockerization is done, a free tier server is created on AWS with Http and 
 * > Write db name to DB_NAME as communitysocial
 * > Write DB_HOST as db
 * > CORS_ALLOWED_ORIGINS=http://<publicip>/
+* esc key down
+* `:wq`
+* Enter
+* `cd ..`
+* `docker-compose up -d --build`
+* `docker-compose start db`
+* `docker exec -it core_db bash`
+* `psql -U postgres`
+* `CREATE DATABASE communitysocial;`
+* `\l`
+* `\q`
+* `exit`
+* `docker-compose up -d --build`
+* `docker-compose run web python manage.py migrate`
+* `docker-compose run web python manage.py createsuperuser`
+* `docker-compose up`

@@ -82,6 +82,8 @@
 1. Users shall be able to see history of their applied events.
 1. Users shall be able to see history of their created requests.
 1. Users shall be able to see history of requests wanted from them.
+1. Users shall be able to see history of their likes.
+1. Users shall be able to see history of their complaints.
 
 ## Deadline
 1. Users shall be able to determine a deadline for applications to be sent to the service they create.

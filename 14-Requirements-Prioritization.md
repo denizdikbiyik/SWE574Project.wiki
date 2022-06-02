@@ -12,7 +12,7 @@
 8 | Notification | 9 | 7 | 7 | 7 | 9 | 7,8 | 4
 9 | Followed Page | 10 | 5 | 3 | 6 | 1 | 5,0 | 3
 10 | User Roles | 1 | 1 | 4 | 1 | 5 | 2,4 | 1
-11 | Main Page |   | 11 | 8 | 10 | 11 | 10,0 | 3 
+11 | Main Page | 11 | 11 | 8 | 10 | 11 | 10,0 | 3 
 12 | Application As-is |   |   |   |   |   |   | 1
 13 | Design Documents |   |   |   |   |   |   | 1
 14 | Deployment |   |   |   |   |   |   | 2

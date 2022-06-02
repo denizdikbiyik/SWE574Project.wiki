@@ -31,7 +31,7 @@
 1. The user with admin role shall be able to choose a service to showcase as a “featured service” from the available services.
 1. The user with admin role shall be able to display the “featured service” to all users on the main page.
 1. The user with admin role shall be able to select at most 2 services as featured for one day.
-1. Users will be able to see featured services for one week duration.
+1. Users will be able to see featured services for one day.
 1. The user with admin role shall be able to see featured services on the admin dashboard.
 1. The user with admin role shall be able to choose an event to showcase as a “featured event” from the available events.
 1. The user with admin role shall be able to display the “featured event” to all users on the main page.

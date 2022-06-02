@@ -1,1 +1,15 @@
-A
+In order to perform the tests of certain features we created mock test data. The idea was implementing 1000 random users, 1000 services and 1000 events using django's faker library. Standard Providers and Localized Providers were used while creating the needed mock data.
+The command to use mock data creation application is: `python manage.py createdata <number>` Where number is the count of mock data to be created. I.e. if the number is 1000, the count of users, services and events to be created will be 1000 each.
+
+* Since Faker does not provide mock images, we used some free images that we downloaded from the internet. There are two sets of images. Profile images and activity images. Our mock data creation application randomly assigns one of the profile pictures to users and one of the activity pictures to services and events.
+* Faker's geo-provider does not create detailed localized data. Geo-location within Turkey provided by this provider is limited to the city centers. In order to overcome this problem, we obtained a list of district centers' geo-location. While setting a geo-location to the mock data we create, our application first randomly assigns a city then randomly assigns a district of that city to the data.
+* In order to assign interests to users and services, we picked 50 items from wikidata and loaded them to our application. While user creation, the application first randomly assigns the count of interests that user will have, then randomly picks that many interest items from our example set and assigns them to that user. On the other hand, since services can only have one wikidata, the application randomly assigns one of the interest items to that service.
+* Services also have a category field. In order to provide categories for the mock service data, the application creates 10 predefined tag objects.
+
+The localized providers we used in this application are Turkish [tr_TR] and American [en_US]. The standard providers are date_time, lorem, person and user_agent.
+
+While creating users, our application makes sure each username is used only once. We first create a user object and then update the profile object. After creating the users, the application creates following objects. This process creates the log and the notification data as well.
+
+While creating services, our application randomly selects a user from the database and checks whether selected user's totalcredit after service creation exceeds 15 credithours. If it exceeds, application randomly selects another user and runs the same control with that user. If not, it creates a new service object with all the relevant data, incl. location, wikidata and category; and updates the user's reservehours. After that it creates the log and the notification data as well.
+
+While creating events, our application randomly selects a user from the database and creates a new event object with all the relevant data, incl. location and wikidata. After that it creates the log and the notification data as well.

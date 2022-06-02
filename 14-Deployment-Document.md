@@ -1,0 +1,2 @@
+After dockerization is done, a free tier server is created on AWS with Http and Https request allowing. The key file should be downloaded while creating the server. Then, the steps below should be followed:
+`chmod 400 <path_to_KeyPair_file>`

@@ -11,9 +11,13 @@
 * [Customer Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/11-Customer-Presentation-1-Scenarios)
 * [Final Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/12-Final-Presentation-Scenarios)
 
-# :mag: [Research](https://github.com/emreerkaslan/SWE573/wiki/Research)
-* [Git](https://github.com/emreerkaslan/SWE573/wiki/Git-Documentation) 
-* [Wikidata](https://github.com/emreerkaslan/SWE573/wiki/Wikidata)
-* [Docker](https://github.com/emreerkaslan/Servio/wiki/Docker)
+# :mag: [Deployment](https://github.com/denizdikbiyik/SWE574Project/wiki/14-Deployment-Document)
+* [Creating Mock Data](https://github.com/denizdikbiyik/SWE574Project/wiki/13-Create-Mock-Data) 
 
-# 🕒 [Meetings](https://github.com/denizdikbiyik/SWE574Project/wiki/02-Meetings)
+# 🕒 [Team Work](https://github.com/denizdikbiyik/SWE574Project/wiki/02-Meetings)
+* [Communication Rules](https://github.com/denizdikbiyik/SWE574Project/wiki/03-Communication-Rules)
+* [Merge Protocol](https://github.com/denizdikbiyik/SWE574Project/wiki/05-Merge-Protocol)
+* [Version Control Protocol](https://github.com/denizdikbiyik/SWE574Project/wiki/06-Version-Control-Protocol)
+* [Milestones](https://github.com/denizdikbiyik/SWE574Project/wiki/09-Project-Milestones)
+* [Glossary](https://github.com/denizdikbiyik/SWE574Project/wiki/04-Glossary)
+* [Log Dictionary](https://github.com/denizdikbiyik/SWE574Project/wiki/10-Log-Dictionary)

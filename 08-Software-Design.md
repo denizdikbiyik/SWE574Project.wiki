@@ -2,7 +2,7 @@
 ![UseCaseDiagram](https://i.ibb.co/TMwZrJM/Use-Case-Diagram5.png)
 
 # Class Diagram
-![ClassDiagram](https://i.ibb.co/Fx2VkBs/Class-Diagram4.png)
+![ClassDiagram](https://i.ibb.co/K0dQL5n/Class-Diagram5.png)
 
 # Sequence Diagrams
 ![CreateService](https://i.ibb.co/RYzPRw6/Create-Service.png)

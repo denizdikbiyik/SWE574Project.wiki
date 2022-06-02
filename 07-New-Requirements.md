@@ -37,7 +37,7 @@
 1. The user with admin role shall be able to display the “featured event” to all users on the main page.
 1. The user with admin role shall be able to select at most 2 events as featured for one day.
 1. The user with admin role shall be able to see featured events on the admin dashboard.
-1. Users will be able to see featured events for one week duration.
+1. Users will be able to see featured events for one day.
 
 ## Recommendation
 1. Users shall be able to get recommendations according to their applied services.

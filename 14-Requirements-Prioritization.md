@@ -1,4 +1,4 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
   | Work Packages | Depends on | Milestone1 | Alper | Muhammet | Emre | Sultan | Average | Milestones
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --

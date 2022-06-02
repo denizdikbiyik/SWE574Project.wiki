@@ -5,9 +5,7 @@
 * [Release](https://github.com/denizdikbiyik/SWE574Project/releases/tag/v0.9) 
 * [Deployed Website](http://54.221.137.246/) 
 * [Requirements](https://github.com/denizdikbiyik/SWE574Project/wiki/07-New-Requirements) 
-* [Requirement Prioritization](https://github.com/denizdikbiyik/SWE574Project/wiki/07-Requirements-Prioritization) 
-* [Diagrams](https://github.com/denizdikbiyik/SWE574Project/wiki/08-Software-Design#use-case-diagram)
-* [Mockups](https://github.com/denizdikbiyik/SWE574Project/wiki/08-Software-Design#mockup)
+* [Software Design](https://github.com/denizdikbiyik/SWE574Project/wiki/08-Software-Design)
 * [Customer Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/11-Customer-Presentation-1-Scenarios)
 * [Final Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/12-Final-Presentation-Scenarios)
 
@@ -15,6 +13,7 @@
 * [Creating Mock Data](https://github.com/denizdikbiyik/SWE574Project/wiki/13-Create-Mock-Data) 
 
 # 🕒 [Team Work](https://github.com/denizdikbiyik/SWE574Project/wiki/02-Meetings)
+* [Requirement Prioritization](https://github.com/denizdikbiyik/SWE574Project/wiki/07-Requirements-Prioritization) 
 * [Communication Rules](https://github.com/denizdikbiyik/SWE574Project/wiki/03-Communication-Rules)
 * [Merge Protocol](https://github.com/denizdikbiyik/SWE574Project/wiki/05-Merge-Protocol)
 * [Version Control Protocol](https://github.com/denizdikbiyik/SWE574Project/wiki/06-Version-Control-Protocol)

@@ -29,7 +29,7 @@ After dockerization is done, a free tier server is created on AWS with Http and 
 * `vi .env `
 * i key down
 * Change related lines as below:
-Write server's public ip to the DJANGO_ALLOWED_HOSTS
-Write db name to DB_NAME as communitysocial
-Write DB_HOST as db
-CORS_ALLOWED_ORIGINS=http://<publicip>/
+* > Write server's public ip to the DJANGO_ALLOWED_HOSTS
+* > Write db name to DB_NAME as communitysocial
+* > Write DB_HOST as db
+* > CORS_ALLOWED_ORIGINS=http://<publicip>/

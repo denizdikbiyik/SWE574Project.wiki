@@ -1,6 +1,7 @@
 # :house: [Home](https://github.com/denizdikbiyik/SWE574Project/wiki) 
 
 # 💻 Project
+
 * [Project](https://github.com/denizdikbiyik/SWE574Project/projects/1)
 * [Code](https://github.com/denizdikbiyik/SWE574Project) 
 * [Release](https://github.com/denizdikbiyik/SWE574Project/releases/tag/v0.9) 
@@ -10,7 +11,7 @@
 * [Customer Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/11-Customer-Presentation-1-Scenarios)
 * [Final Presentation Scenarios](https://github.com/denizdikbiyik/SWE574Project/wiki/12-Final-Presentation-Scenarios)
 
-# :mag: Deployment
+# 🚀 Deployment
 * [Deployment Instructions](https://github.com/denizdikbiyik/SWE574Project/wiki/14-Deployment-Document)
 * [Creating Mock Data](https://github.com/denizdikbiyik/SWE574Project/wiki/13-Create-Mock-Data) 
 

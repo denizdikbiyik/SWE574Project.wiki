@@ -1,8 +1,7 @@
 # :house: [Home](https://github.com/denizdikbiyik/SWE574Project/wiki) 
 
 # 💻 Project
-
-* [Project](https://github.com/denizdikbiyik/SWE574Project/projects/1)
+* [Project](https://github.com/denizdikbiyik/SWE574Project/projects/1)
 * [Code](https://github.com/denizdikbiyik/SWE574Project) 
 * [Release](https://github.com/denizdikbiyik/SWE574Project/releases/tag/v0.9) 
 * [Deployed Website](http://54.221.137.246/) 

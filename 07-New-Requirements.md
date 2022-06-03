@@ -67,8 +67,6 @@
 1. Users shall be able to search events by determining the range according to the location they choose.
 1. Users shall be able to search events by delivery time.
 1. Users shall be able to make an event query with a search term on the name, description and wiki description of the event.
-1. Users shall not be able to get rich more if their service is taken more.
-1. Users shall not be able to get poor more if their service is not taken.
 
 ## Search Log
 1. Users shall be able to see all search logs with the number of results found.
